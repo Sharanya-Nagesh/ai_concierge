@@ -1,0 +1,6 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,CF06_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,Later: Use examples from business. || Use examples from education.,"Clustering is a technique used in data analysis and machine learning where a set of data points are grouped into clusters based on their similarity. The goal is to organize the data into groups such that data points within the same cluster are more similar to each other than to those in other clusters. This process helps in identifying patterns and structures within the data.
+
+For example, in business, clustering can be used to group customers based on their purchasing behavior. By analyzing the purchase history, customers might be clustered into groups such as ""frequent buyers,"" ""occasional buyers,"" and ""loyal customers."" This information can help businesses tailor their marketing strategies and improve customer service.
+
+In education, clustering can be applied to categorize students based on their academic performance. Students might be grouped into clusters such as ""high achievers,"" ""average performers,"" and ""struggling learners."" This categorization can assist educators in developing targeted teaching strategies and interventions to support students effectively.",23.12 seconds (smoke test)

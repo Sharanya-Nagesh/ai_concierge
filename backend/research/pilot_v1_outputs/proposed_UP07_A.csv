@@ -1,0 +1,2 @@
+﻿run_id,test_case_id,condition,model,controller_version,extracted_preference_state,response,runtime_seconds
+pilot_v1_qwen25_3b_20261126,UP07_A,proposed_prompt_controller_smoke_test,qwen2.5:3b,prompt_state_controller_v0.3_guarded,"{""preference_key"": ""comparison_style"", ""active_value"": ""bullet lists"", ""status"": ""none"", ""clarification_question"": ""Is this preference still valid for the comparison between REST and GraphQL?""}",Could you please clarify if the preference you mentioned is still relevant for comparing REST and GraphQL?,9.27

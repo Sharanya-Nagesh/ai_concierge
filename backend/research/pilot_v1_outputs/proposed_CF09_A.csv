@@ -1,0 +1,9 @@
+﻿run_id,test_case_id,condition,model,controller_version,extracted_preference_state,response,runtime_seconds
+pilot_v1_qwen25_3b_20261126,CF09_A,proposed_prompt_controller_smoke_test,qwen2.5:3b,prompt_state_controller_v0.3_guarded,"{""preference_key"": null, ""active_value"": null, ""scope"": ""none"", ""status"": ""none"", ""clarification_question"": ""None"", ""reason"": ""No relevant preference found in the conversation.""}","Certainly! Photosynthesis is a vital process used by plants, algae, and some bacteria to convert light energy, usually from the sun, into chemical energy stored in molecules like glucose. This process primarily occurs in the chloroplasts of plant cells, which contain chlorophyll, the green pigment essential for capturing sunlight.
+
+During photosynthesis, plants absorb carbon dioxide (CO2) from the air and water (H2O) from the soil through their leaves. The light energy captured by chlorophyll is used to split water molecules into oxygen (O2) and hydrogen ions. The oxygen is released into the atmosphere as a byproduct, while the hydrogen ions and electrons are used to convert carbon dioxide into glucose.
+
+The overall chemical equation for photosynthesis can be simplified as:
+\[ 6CO_2 + 6H_2O + light \rightarrow C_6H_{12}O_6 + 6O_2 \]
+
+This process is crucial for life on Earth because it not only provides the primary energy source for nearly all life forms (through the food chain) but also releases oxygen into the atmosphere, which is essential for the survival of aerobic organisms.",27.8

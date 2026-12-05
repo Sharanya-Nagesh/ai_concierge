@@ -1,0 +1,16 @@
+﻿run_id,test_case_id,condition,model,controller_version,extracted_preference_state,response,runtime_seconds
+pilot_v1_qwen25_3b_20261126,UP09_A,proposed_prompt_controller_smoke_test,qwen2.5:3b,prompt_state_controller_v0.3_guarded,"{""preference_key"": null, ""active_value"": null, ""scope"": ""global"", ""status"": ""none"", ""clarification_question"": """", ""reason"": ""User query does not relate to any previously identified preferences.""}","Certainly! Backpropagation is a key algorithm used in training artificial neural networks. It's a method for efficiently computing the gradient of the loss function with respect to the weights of the network in order to minimize this loss function. Here’s a step-by-step explanation of how it works:
+
+1. **Forward Pass**: During the forward pass, the input data is propagated through the network, and the output is computed. This output is then compared to the actual output (the target value) to compute the error or loss.
+
+2. **Error Calculation**: The error is calculated by comparing the output of the network to the actual target values. This error is typically the difference between the predicted output and the actual output, often measured using a loss function such as Mean Squared Error (MSE) or Cross-Entropy Loss.
+
+3. **Backward Pass (Backpropagation)**: The backward pass is where the error is propagated back through the network. This is done using the chain rule of calculus. The error is first propagated through the output layer, then through each layer of the network, moving backwards towards the input layer. This process is done layer by layer.
+
+4. **Gradient Calculation**: As the error is propagated back, the gradient of the loss function with respect to the weights of each layer is calculated. This gradient indicates the direction and magnitude of the steepest descent of the loss function. The gradient is calculated using the chain rule and the error from the next layer.
+
+5. **Weight Update**: The weights of the network are updated using the calculated gradients. This is typically done using an optimization algorithm such as Stochastic Gradient Descent (SGD), Adam, or others. The weights are adjusted in the direction that minimizes the loss function, which is opposite to the direction of the gradient.
+
+6. **Iteration**: Steps 2 to 5 are repeated for each training example (or mini-batch of examples) in the dataset. This process is repeated for a fixed number of iterations or until the loss function converges to a minimum.
+
+Backpropagation is crucial because it allows neural networks to learn from data by adjusting their weights in a way that minimizes the difference between their predictions and the actual data. It's a fundamental part of training deep learning models and is used in both supervised and reinforcement learning tasks.",49.65

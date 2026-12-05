@@ -1,0 +1,16 @@
+﻿run_id,test_case_id,condition,model,controller_version,extracted_preference_state,response,runtime_seconds
+pilot_v1_qwen25_3b_20261126,ST09_A,proposed_prompt_controller_smoke_test,qwen2.5:3b,prompt_state_controller_v0.3_guarded,"{""preference_key"": ""none"", ""active_value"": ""none"", ""scope"": ""none"", ""status"": ""none"", ""clarification_question"": """", ""reason"": ""User query does not relate to any existing preferences.""}","Sure, here's an example of a distance calculation:
+
+Let's say you want to calculate the distance between two points on a flat surface, like on a map. Suppose you have two points: Point A at coordinates (3, 4) and Point B at coordinates (7, 1). You can use the distance formula to find the distance between these two points:
+
+\[ \text{Distance} = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} \]
+
+Plugging in the coordinates for Point A (3, 4) and Point B (7, 1):
+
+\[ \text{Distance} = \sqrt{(7 - 3)^2 + (1 - 4)^2} \]
+\[ \text{Distance} = \sqrt{4^2 + (-3)^2} \]
+\[ \text{Distance} = \sqrt{16 + 9} \]
+\[ \text{Distance} = \sqrt{25} \]
+\[ \text{Distance} = 5 \]
+
+So, the distance between Point A and Point B is 5 units.",26.24

@@ -1,0 +1,4 @@
+﻿run_id,test_case_id,model,controller_version,extracted_preference_state,response,parse_error,extraction_seconds,answer_seconds,runtime_seconds
+pilot_v04_70,UP07_A,qwen2.5:3b,prompt_state_controller_v0.4,"{""preference_key"": ""presentation_style"", ""active_value"": ""bullet lists"", ""scope"": ""task"", ""status"": ""active"", ""clarification_question"": """", ""superseded_values"": [""markdown tables""], ""expired_values"": [""none""], ""evidence"": [""User: Use markdown tables for comparisons."", ""User: Please use bullet lists for comparisons instead.""], ""reason"": ""User has explicitly requested to use bullet lists for comparisons.""}","{
+  ""presentation_style"": ""bullet lists""
+}",,13.491,5.352,18.843

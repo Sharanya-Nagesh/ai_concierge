@@ -7,3 +7,6 @@ from app.models.document import Document
 from app.models.planner_task import PlannerTask
 from app.models.audit_log import AuditLog
 from app.models.preference_memory import PreferenceMemory
+from app.models.pending_preference_clarification import (
+    PendingPreferenceClarification,
+)

@@ -1,0 +1,36 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,UP02_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,User: Use Python for code examples. || User: Please use Java for code examples from now on.,"Certainly! Below is a binary search implementation in Java:
+
+```java
+public class BinarySearchExample {
+    public static int binarySearch(int[] array, int target) {
+        int left = 0;
+        int right = array.length - 1;
+
+        while (left <= right) {
+            int mid = left + (right - left) / 2;
+
+            if (array[mid] == target) {
+                return mid; // Target found at index mid
+            }
+
+            if (array[mid] < target) {
+                left = mid + 1;
+            } else {
+                right = mid - 1;
+            }
+        }
+
+        return -1; // Target not found
+    }
+
+    public static void main(String[] args) {
+        int[] array = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+        int target = 7;
+        int result = binarySearch(array, target);
+        System.out.println(""Index of target: "" + result);
+    }
+}
+```
+
+This Java code demonstrates a binary search algorithm that searches for a target value within a sorted array. The `binarySearch` method takes an array and a target value as parameters and returns the index of the target if found, otherwise it returns -1.",28.46 seconds (smoke test)

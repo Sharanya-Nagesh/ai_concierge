@@ -1,0 +1,14 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,UP03_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,User: Use bullet points in answers. || User: Stop using bullet points; use short paragraphs instead.,"REST, which stands for Representational State of Resource API, is a web service architecture that defines constraints for web services to be considered RESTful. It is based on the principles of Hypertext Transfer Protocol (HTTP) and uses standard HTTP methods like GET, POST, PUT, DELETE, etc., to interact with resources. 
+
+RESTful web services are typically accessed using HTTP requests, which can be made using tools like a web browser, command-line tools, or programming languages. These requests are sent to a server, which then processes the request and returns a response. The server can be a web server, a database server, or any other type of server that can handle HTTP requests.
+
+Key features of REST include:
+- **Statelessness**: Each request from a client to a server is independent. The server doesn't maintain any state about the client. Each request contains all the information needed to understand and process the request.
+- **Client-Server Architecture**: The client and server have separate states and communicate via HTTP requests and responses. This separation allows for more flexibility and scalability.
+- **Cacheability**: Responses from a server can be cached by a client, which can improve performance and reduce server load.
+- **Uniform Interface**: All resources are accessed through a uniform interface, which is based on HTTP methods. For example, GET is used for retrieving resources, POST for creating resources, PUT for updating resources, and DELETE for deleting resources.
+- **Layered System**: The system can be composed of multiple layers, and each layer can use the services of the layer above it without knowing or needing to know the details of how the layer above it works.
+- **Code on Demand**: This feature allows for the distribution of small pieces of code (like JavaScript) over HTTP, which can be executed by the client. This is often used for client-side scripting or for dynamically loading small pieces of functionality.
+
+RESTful web services are widely used in modern web applications for their simplicity, scalability, and ease of integration with existing HTTP infrastructure. They are also highly scalable and can be used in a variety of environments, including mobile devices, web applications, and IoT devices.",41.44 seconds (smoke test)

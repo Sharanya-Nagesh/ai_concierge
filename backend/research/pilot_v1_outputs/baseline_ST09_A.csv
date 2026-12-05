@@ -1,0 +1,24 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,ST09_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,Use metric units in examples.,"Sure, here's an example of a distance calculation using metric units:
+
+Let's say you want to calculate the distance between two points on a map: Point A at coordinates (34.0522, -118.2437) and Point B at coordinates (34.0533, -118.2456). Both coordinates are in decimal degrees, which we can convert to meters using the Haversine formula for a more accurate calculation, or we can use a simpler method for illustration purposes.
+
+For simplicity, let's assume the Earth is a perfect sphere with a radius of approximately 6,371,000 meters. The distance calculation between two points on a sphere can be approximated using the spherical law of cosines:
+
+\[ d = 2 \times r \times \arcsin\left(\sqrt{\sin^2\left(\frac{\Delta\phi}{2}\right) + \cos(\phi_1) \cos(\phi_2) \sin^2\left(\frac{\Delta\lambda}{2}\right)}\right) \]
+
+Where:
+- \( d \) is the distance between the two points.
+- \( r \) is the radius of the Earth.
+- \( \Delta\phi \) is the difference in latitude.
+- \( \Delta\lambda \) is the difference in longitude.
+- \( \phi_1 \) and \( \phi_2 \) are the latitudes of the two points.
+
+For Point A (34.0522, -118.2437) and Point B (34.0533, -118.2456):
+- \( \phi_1 = 34.0522^\circ \)
+- \( \phi_2 = 34.0533^\circ \)
+- \( \Delta\phi = 34.0533^\circ - 34.0522^\circ = 0.0011^\circ \)
+- \( \Delta\lambda = -118.2456^\circ - (-118.2437^\circ) = -0.0019^\circ \)
+
+Using the formula:
+\[ d = 2 \times 6,371,000 \times \arcsin\left(\sqrt{\",42.9 seconds (smoke test)

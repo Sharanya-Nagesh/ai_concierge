@@ -1,0 +1,15 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,CF05_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,Use tables for comparisons. || Later: Avoid tables.,"Certainly! When comparing REST (Representational State Transfer) and GraphQL, it's helpful to use a table to organize the key differences and similarities between these two API architectures.
+
+Here's a comparison table:
+
+| Aspect | REST (Representational State Transfer) | GraphQL |
+|--------|------------------------------------------|----------|
+| **Data Model** | REST uses a collection of resources, each with a specific URL. | GraphQL uses a single endpoint that returns a complete data structure. |
+| **Data Retrieval** | REST requires making multiple requests to retrieve related data. | GraphQL allows for a single request to fetch all the required data. |
+| **Data Flexibility** | REST is more rigid and requires making multiple requests to get all the data needed. | GraphQL is more flexible and can return only the data needed, reducing the amount of data transferred. |
+| **Performance** | REST can be less efficient due to multiple requests. | GraphQL can improve performance by reducing the number of requests and minimizing data transfer. |
+| **Complexity** | REST is simpler and easier to understand. | GraphQL can be more complex to set up and understand, especially for complex queries. |
+| **Data Structure** | REST returns data in a hierarchical structure. | GraphQL returns data in a single, unified data structure. |
+
+This table provides a clear overview of how REST and GraphQL differ in terms of data handling and retrieval. GraphQL is particularly useful in scenarios where you need to fetch specific data points and don't want to make multiple requests, which can be a significant advantage in terms of performance and efficiency.",35.64 seconds (smoke test)

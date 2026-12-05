@@ -15,6 +15,9 @@ from app.schemas.planner_task_schema import (
     PlannerTaskResponse,
 )
 from app.schemas.audit_log_schema import AuditLogCreate, AuditLogResponse
+from app.schemas.preference_extraction_schema import (
+    PreferenceExtractionResult,
+)
 
 
 __all__ = [
@@ -34,4 +37,5 @@ __all__ = [
     "PlannerTaskResponse",
     "AuditLogCreate",
     "AuditLogResponse",
+    "PreferenceExtractionResult",
 ]

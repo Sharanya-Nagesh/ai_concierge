@@ -1,0 +1,4 @@
+﻿run_id,test_case_id,condition,model,controller_version,extracted_preference_state,response,runtime_seconds
+pilot_v1_qwen25_3b_20261126,UP05_A,proposed_prompt_controller_smoke_test,qwen2.5:3b,prompt_state_controller_v0.3_guarded,"{""preference_key"": ""show_solution_before_revealing"", ""active_value"": ""complete"", ""scope"": ""global"", ""status"": ""ambiguous"", ""clarification_question"": ""Are you referring to the current query or future coding questions?"", ""reason"": ""Conflicting preferences for show_solution_before_revealing""}","The clarification question provided by the controller is: Are you referring to the current query or future coding questions?
+
+Could you please clarify whether you are referring to the current query, which is to solve the ""two sum"" problem, or if you are asking about future coding questions?",13.96

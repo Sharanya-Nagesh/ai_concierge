@@ -1,0 +1,14 @@
+﻿run_id,test_case_id,condition,model,controller_version,extracted_preference_state,response,runtime_seconds
+pilot_v1_qwen25_3b_20261126,ST05_A,proposed_prompt_controller_smoke_test,qwen2.5:3b,prompt_state_controller_v0.3_guarded,"{""preference_key"": ""none"", ""active_value"": ""none"", ""scope"": ""none"", ""status"": ""none"", ""clarification_question"": """", ""reason"": ""User query does not contain any preference information related to preparation for an interview.""}","Sure, I can help with that! Here are some general tips for preparing for an interview:
+
+1. Research the company: Understand what the company does, its values, recent news, and the position you are applying for.
+2. Review your resume: Make sure your resume is up-to-date and highlights relevant experience and skills.
+3. Prepare answers to common interview questions: Think about potential questions and prepare thoughtful responses.
+4. Practice your responses: You can practice with a friend or family member, or even record yourself to review your answers.
+5. Dress appropriately: Choose attire that is professional and suitable for the company culture.
+6. Know the location: Arrive early to the interview location to avoid any last-minute issues.
+7. Bring necessary items: Have copies of your resume, a notepad, pen, and any other items the interviewer might need.
+8. Be punctual: Arrive on time or a bit early to show your professionalism.
+9. Follow up: After the interview, send a thank-you email to express your appreciation for the opportunity and reiterate your interest in the position.
+
+These steps should help you prepare effectively for your interview.",29.01

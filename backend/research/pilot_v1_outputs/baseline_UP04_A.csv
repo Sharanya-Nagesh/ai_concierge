@@ -1,0 +1,2 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,UP04_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,"User: Call me by my first name. || User: Actually, do not use my name when replying.","Of course! I'd be happy to help you plan your day. Since we're keeping things casual, feel free to call me by my first name. What time do you wake up in the morning, and what are your priorities for the day?",12.58 seconds (smoke test)

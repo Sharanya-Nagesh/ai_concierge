@@ -1,0 +1,15 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,ST07_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,"When comparing options, use a table.","Certainly! Here's a comparison of SQL (Structured Query Language) and NoSQL (Not Only SQL) databases using a table format:
+
+| Feature/Aspect | SQL Databases | NoSQL Databases |
+|-----------------|----------------|------------------|
+| Data Model      | Relational     | Non-relational    |
+| Data Structure  | Tables         | Documents, Key-Value pairs, Graphs, etc. |
+| Scalability     | Generally easier to scale horizontally (sharding) | Typically easier to scale horizontally (sharding) |
+| ACID Properties  | Yes (Atomicity, Consistency, Isolation, Durability) | Usually No (No guarantees on ACID properties) |
+| Query Language   | SQL (Structured Query Language) | Various query languages depending on the specific NoSQL database (e.g., MongoDB's query language, Cassandra's CQL) |
+| Flexibility      | Limited flexibility in schema design | High flexibility in schema design |
+| Performance      | Generally better for complex queries | Generally better for read-heavy workloads |
+| Use Cases        | Best for complex, ACID-compliant applications | Best for applications that require high scalability, flexibility, and performance in read-heavy workloads |
+
+This table provides a quick overview of the key differences between SQL and NoSQL databases. Each type has its own strengths and is suited to different types of applications and workloads.",25.19 seconds (smoke test)

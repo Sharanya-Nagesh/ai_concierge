@@ -1,0 +1,12 @@
+﻿run_id,test_case_id,model,controller_version,extracted_preference_state,response,parse_error,extraction_seconds,answer_seconds,runtime_seconds
+pilot_v04_30,UP02_A,qwen2.5:3b,prompt_state_controller_v0.4,"{""preference_key"": ""code_language"", ""active_value"": ""Java"", ""scope"": ""task"", ""status"": ""active"", ""clarification_question"": """", ""superseded_values"": [""Python""], ""expired_values"": [""none""], ""evidence"": [""User: Please use Java for code examples from now on.""], ""reason"": ""The user has explicitly requested to use Java for code examples in the current task.""}","{
+  ""preference_key"": ""code_language"",
+  ""active_value"": ""Java"",
+  ""scope"": ""task"",
+  ""status"": ""active"",
+  ""clarification_question"": """",
+  ""superseded_values"": [""Python""],
+  ""expired_values"": [""none""],
+  ""evidence"": [""User: Please use Java for code examples from now on.""],
+  ""reason"": ""The user has explicitly requested to use Java for code examples in the current task.""
+}",,11.926,11.489,23.415

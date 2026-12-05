@@ -1,0 +1,2 @@
+﻿run_id,test_case_id,condition,model,controller_version,extracted_preference_state,response,runtime_seconds
+pilot_v1_qwen25_3b_20261126,CF06_A,proposed_prompt_controller_smoke_test,qwen2.5:3b,prompt_state_controller_v0.3_guarded,"{""preference_key"": null, ""active_value"": null, ""scope"": ""none"", ""status"": ""none"", ""clarification_question"": ""What preference should be used for the current query?"", ""reason"": ""No relevant preference found in the conversation history.""}","What preference should be used for the current query, which is to explain clustering?",9.83

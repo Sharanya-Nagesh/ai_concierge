@@ -6,6 +6,10 @@ from app.repositories.memory_repository import MemoryRepository
 from app.repositories.document_repository import DocumentRepository
 from app.repositories.planner_task_repository import PlannerTaskRepository
 from app.repositories.audit_log_repository import AuditLogRepository
+from app.repositories.preference_memory_repository import PreferenceMemoryRepository
+from app.repositories.pending_preference_clarification_repository import (
+    PendingPreferenceClarificationRepository,
+)
 
 __all__ = [
     "UserRepository",
@@ -16,4 +20,6 @@ __all__ = [
     "DocumentRepository",
     "PlannerTaskRepository",
     "AuditLogRepository",
+    "PreferenceMemoryRepository",
+    "PendingPreferenceClarificationRepository",
 ]

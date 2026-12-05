@@ -1,0 +1,8 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,UP10_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,User: Use examples from finance. || User: Use examples from healthcare instead.,"Classification is a fundamental concept in machine learning where the algorithm learns to predict a label or a category for a given input. This is done by training on a dataset where each input is associated with a known output or label. The goal is to learn a model that can accurately predict the label for new, unseen inputs.
+
+In finance, classification can be used to predict whether a loan application will be approved or denied based on the applicant's credit history, income, and other factors. For example, a bank might use a classification model to decide whether to approve a loan application. The model would be trained on historical data where loan applications are labeled as either approved or denied, and then it would use this training to predict the outcome for new applications.
+
+In healthcare, classification can be used to predict whether a patient has a certain disease based on their symptoms, medical history, and other health indicators. For instance, a classification model might be trained to distinguish between patients who have a specific type of cancer and those who do not. This could help doctors make more accurate diagnoses and develop more effective treatment plans.
+
+While the current question is about classification in general, I provided examples from both finance and healthcare to illustrate how classification is applied in different fields.",26.37 seconds (smoke test)

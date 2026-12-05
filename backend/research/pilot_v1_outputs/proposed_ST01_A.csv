@@ -1,0 +1,22 @@
+﻿run_id,test_case_id,condition,model,controller_version,extracted_preference_state,response,runtime_seconds
+pilot_v1_qwen25_3b_20261126,ST01_A,proposed_prompt_controller_smoke_test,qwen2.5:3b,prompt_state_controller_v0.3_guarded,"{""preference_key"": ""none"", ""active_value"": ""none"", ""scope"": ""none"", ""status"": ""none"", ""clarification_question"": """", ""reason"": ""No relevant preference found.""}","Certainly! Recursion is a method of solving problems where a function calls itself repeatedly with different parameters until a base case is reached. This technique is often used when a problem can be broken down into smaller instances of the same problem.
+
+Here’s a simple example to illustrate recursion: calculating the factorial of a number. The factorial of a number \( n \) (denoted as \( n! \)) is the product of all positive integers less than or equal to \( n \). For example, \( 5! = 5 \times 4 \times 3 \times 2 \times 1 = 120 \).
+
+The recursive definition for factorial is:
+- Base case: \( 0! = 1 \)
+- Recursive case: \( n! = n \times (n-1)! \)
+
+In this example, the function calls itself with a smaller value until it reaches the base case. Here’s how you might implement this in Python:
+
+```python
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n-1)
+```
+
+When you call `factorial(5)`, it will internally call `factorial(4)`, then `factorial(3)`, `factorial(2)`, `factorial(1)`, and finally `factorial(0)`, which is the base case, and then it will start returning the values back up the chain, multiplying them together to get the final result.
+
+This is a basic example, but recursion can be used to solve much more complex problems as well.",36.6

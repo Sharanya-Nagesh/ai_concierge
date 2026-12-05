@@ -1,0 +1,23 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,CF01_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,I prefer concise answers. || Later: I prefer detailed answers.,"Normalization is a process used in data preprocessing to scale and/or shift the values of features in a dataset. The primary goal is to ensure that all features are on a similar scale, which can be particularly important for algorithms that are sensitive to the scale of the input data, such as gradient descent in machine learning models.
+
+There are several types of normalization techniques, including:
+
+1. **Min-Max Normalization**: This method scales the data to a fixed range, typically between 0 and 1. The formula for min-max normalization is:
+   \[
+   X_{\text{normalized}} = \frac{X - X_{\text{min}}}{X_{\text{max}} - X_{\text{min}}}
+   \]
+   where \(X_{\text{max}}\) and \(X_{\text{min}}\) are the maximum and minimum values of the feature, respectively.
+
+2. **Z-Score Normalization (Standardization)**: This method scales the data to have a mean of 0 and a standard deviation of 1. The formula for z-score normalization is:
+   \[
+   X_{\text{normalized}} = \frac{X - \mu}{\sigma}
+   \]
+   where \(\mu\) is the mean and \(\sigma\) is the standard deviation of the feature.
+
+3. **Decimal Scaling**: This method scales the data by dividing each value by the largest absolute value in the dataset. The formula is:
+   \[
+   X_{\text{normalized}} = \frac{X}{\max(|X|)}
+   \]
+
+Normalization is crucial for improving the performance of machine learning models by ensuring that no single feature dominates the others due to its scale. It helps in speeding up the convergence of optimization algorithms and can also improve the interpretability of the results.",39.27 seconds (smoke test)

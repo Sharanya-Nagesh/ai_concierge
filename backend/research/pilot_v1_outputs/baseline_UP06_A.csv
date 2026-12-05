@@ -1,0 +1,10 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,UP06_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,User: Avoid analogies; use precise technical explanations. || User: Use simple analogies.,"Certainly! Let's use a simple analogy to explain database indexing.
+
+Imagine you have a library with a vast collection of books. Each book has a title and an author. To find a specific book quickly, you could either search through every book one by one, or you could create a card index where each entry lists the title and author of every book, along with the book's location in the library.
+
+In this analogy, the card index acts like a database index. The index (or the card index) is a separate structure that helps you find the information you need more efficiently. Just as the card index allows you to find a specific book by its title and author, a database index allows a database to find specific data more quickly by using a key.
+
+In a database, the index is a special data structure that contains information about the data in the table. It allows the database to locate the exact location of the data much faster than scanning the entire table. This is particularly useful for frequently accessed data, as it can significantly speed up the process of retrieving data.
+
+So, just as a card index helps you find a specific book quickly in a library, a database index helps a database quickly locate the exact data you need from a table.",27.55 seconds (smoke test)

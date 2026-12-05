@@ -1,0 +1,11 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,ST06_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,Avoid unnecessary jargon in explanations.,"Gradient descent is a method used in machine learning to find the minimum of a function, often used to optimize the parameters of a model. Imagine you're standing at the top of a hill, and your goal is to reach the bottom. The steepest way to do this is by always moving downhill, which is similar to how gradient descent works.
+
+Here’s a simple way to understand it:
+
+1. **Start at a point**: You begin at a starting point, which is your initial guess for the minimum of the function.
+2. **Calculate the gradient**: The gradient is like the steepest slope at your current position. It tells you which direction to move to get to the bottom of the hill faster.
+3. **Move in the direction of the gradient**: You move a little bit in the direction of the steepest slope. The size of this step is controlled by a parameter called the learning rate.
+4. **Repeat**: You repeat steps 2 and 3 until you reach a point where the gradient is very small or close to zero, indicating you've likely found a minimum.
+
+In machine learning, the function you're trying to minimize is often the loss function, which measures how well your model is performing. By iteratively adjusting the model's parameters using gradient descent, you can find the set of parameters that minimizes the loss function, leading to better model performance.",25.51 seconds (smoke test)

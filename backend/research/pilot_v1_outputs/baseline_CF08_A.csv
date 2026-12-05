@@ -1,0 +1,2 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,CF08_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,Later: Use formal language. || Address me informally.,"Sure, I'd be happy to help you draft a professional message. Could you please provide me with more details about the purpose and context of the message?",11.45 seconds (smoke test)

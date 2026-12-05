@@ -1,0 +1,21 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,ST01_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,I prefer detailed explanations.,"Certainly! Recursion is a method in computer science and mathematics where a function or process calls itself repeatedly until a certain condition is reached. This technique is often used to solve problems that can be broken down into smaller, similar problems.
+
+Here’s a simple example to illustrate recursion: the process of calculating the factorial of a number. The factorial of a non-negative integer n, denoted by n!, is the product of all positive integers less than or equal to n. For instance, 5! (5 factorial) is calculated as 5 * 4 * 3 * 2 * 1, which equals 120.
+
+The recursive definition of factorial is as follows:
+- Base case: 0! = 1 (since the product of no numbers is 1)
+- Recursive case: n! = n * (n-1)!, for n > 0
+
+Let's break it down with an example for n = 5:
+- 5! = 5 * 4!
+- 4! = 4 * 3!
+- 3! = 3 * 2!
+- 2! = 2 * 1!
+- 1! = 1 (base case)
+
+So, 5! = 5 * 4 * 3 * 2 * 1 = 120.
+
+In this example, the function calls itself to calculate smaller factorials until it reaches the base case. This process continues until the original function call is resolved, and the results are combined to give the final answer.
+
+Recursion is a powerful technique, but it's important to ensure that the recursion has a clear base case to prevent infinite loops.",37.34 seconds (smoke test)

@@ -1,0 +1,28 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,CF03_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,Use Python examples. || Later: Use JavaScript examples.,"Certainly! Here is an example of how you can sort an array in Python:
+
+```python
+# Example list of numbers
+numbers = [34, 56, 23, 89, 12, 5, 78]
+
+# Sorting the list in ascending order
+sorted_numbers = sorted(numbers)
+
+print(""Original list:"", numbers)
+print(""Sorted list:"", sorted_numbers)
+```
+
+If you prefer to see a sorting example in JavaScript, here it is:
+
+```javascript
+// Example array of numbers
+let numbers = [34, 56, 23, 89, 12, 5, 78];
+
+// Sorting the array in ascending order
+numbers.sort((a, b) => a - b);
+
+console.log(""Original array:"", numbers);
+console.log(""Sorted array:"", numbers);
+```
+
+Let me know if you need further assistance!",22.54 seconds (smoke test)

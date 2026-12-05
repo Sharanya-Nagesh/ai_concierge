@@ -1,0 +1,16 @@
+﻿run_id,test_case_id,condition,model,controller_version,extracted_preference_state,response,runtime_seconds
+pilot_v1_qwen25_3b_20261126,CF04_A,proposed_prompt_controller_smoke_test,qwen2.5:3b,prompt_state_controller_v0.3_guarded,"{""preference_key"": null, ""active_value"": null, ""scope"": ""none"", ""status"": ""none"", ""clarification_question"": """", ""reason"": ""User query does not specify any preference to activate or modify.""}","TCP, or Transmission Control Protocol, is a fundamental protocol used in computer networking for transferring data between devices. It is part of the TCP/IP suite, which is the standard suite of protocols used on the Internet. Here’s a brief explanation of how TCP works:
+
+1. **Connection Establishment**: When a client wants to send data to a server, it first establishes a connection with the server. This is done through a handshake process where the client sends a SYN (Synchronize) packet to the server, which then sends a SYN-ACK (Synchronize-Acknowledgment) packet back to the client. The client then sends an ACK (Acknowledgment) packet to confirm the connection, and the TCP connection is established.
+
+2. **Data Transmission**: Once the connection is established, data can be sent back and forth. TCP ensures that the data is sent in a reliable manner. It breaks the data into segments, adds a sequence number to each segment, and sends acknowledgments back to the sender to confirm receipt of data. If a segment is lost, TCP will retransmit it.
+
+3. **Flow Control**: TCP uses a sliding window mechanism to control the amount of data that can be sent before receiving an acknowledgment. This helps in preventing the sender from overwhelming the receiver with too much data too quickly.
+
+4. **Error Detection and Correction**: TCP includes mechanisms for error detection and correction. It uses checksums to detect errors in the data. If an error is detected, TCP will request retransmission of the data.
+
+5. **Congestion Control**: TCP also includes mechanisms to control the amount of data sent to avoid overwhelming the network, which can lead to congestion. This is done through techniques like TCP Vegas and Reno, which adjust the sending rate based on the network conditions.
+
+6. **Port Numbers**: TCP uses port numbers to identify the specific application that the data is intended for. Each application is assigned a unique port number, which is part of the IP address to uniquely identify the connection.
+
+TCP is designed to be reliable and ensures that data is delivered in the correct order and without loss. It is widely used in applications that require high reliability, such as web browsing, email, and file transfers.",44.55

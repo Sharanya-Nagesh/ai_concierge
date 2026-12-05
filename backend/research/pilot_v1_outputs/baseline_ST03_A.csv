@@ -1,0 +1,19 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,ST03_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,"When teaching me, include a simple example.","Certainly! Binary search is an efficient algorithm for finding an item from a sorted list of items. It works by repeatedly dividing in half the portion of the list that could contain the item, until you've narrowed down the possible locations to just one.
+
+Here's a simple example to illustrate how binary search works:
+
+Let's say we have a sorted list of numbers: [1, 3, 5, 7, 9, 11, 13, 15, 17, 19]
+
+We want to find the number 9 in this list using binary search.
+
+1. **Initial Setup**: The list is [1, 3, 5, 7, 9, 11, 13, 15, 17, 19]. The middle element is 9, which is the number we're looking for. The search is successful in just one step.
+
+If we didn't find the number, we would continue the process. For instance, if we were looking for 10, the steps would be:
+
+1. The list is [1, 3, 5, 7, 9, 11, 13, 15, 17, 19]. The middle element is 9. Since 10 is greater than 9, we look in the upper half: [11, 13, 15, 17, 19].
+2. The next middle element is 15. Since 10 is less than 15, we look in the lower half: [11, 13, 15, 17, 19].
+3. The next middle element is 13. Since 10 is less than 13, we look in the lower half: [11, 13, 15, 17, 19].
+4. The next middle element is 15. Since 10 is less than 15, we look in the lower half: [11, 13, 15, 17, 19].
+5. The next middle element is 13. Since 10 is less than 13, we look in the lower half: [11, 13, 15, 17, 19].
+6. The next middle element is 11",43.84 seconds (smoke test)

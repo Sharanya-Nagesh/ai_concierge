@@ -1,0 +1,16 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,UP07_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,User: Use markdown tables for comparisons. || User: Please use bullet lists for comparisons instead.,"Certainly! Here is a comparison between REST and GraphQL using bullet lists:
+
+- **REST (Representational State Transfer)**
+  - Uses HTTP methods (GET, POST, PUT, DELETE, etc.) to interact with the server.
+  - Typically uses URLs to identify resources.
+  - Provides a fixed set of operations (CRUD: Create, Read, Update, Delete) for each resource.
+  - The client sends a request with the necessary data, and the server returns the requested data or an error message.
+  - The server does not provide a detailed schema to the client, which can be a limitation for complex queries.
+
+- **GraphQL**
+  - Allows clients to request exactly the data they need, reducing the amount of data transferred.
+  - Uses a query language (GraphQL) to define the data the client needs.
+  - Provides a schema that defines the available types and fields, allowing for more complex and dynamic data retrieval.
+  - The client sends a single request with a GraphQL query, and the server returns the requested data.
+  - Can be more complex to set up initially, but offers greater flexibility and efficiency in data retrieval.",25.52 seconds (smoke test)

@@ -1,0 +1,18 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,ST10_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,"For technical topics, explain the intuition first.","Certainly! Attention in transformers is a mechanism that allows the model to focus on specific parts of the input data when making predictions. This is particularly useful in natural language processing tasks where the model needs to weigh the importance of different words in a sentence.
+
+To understand attention, let's start with the concept of a simple dot product between two vectors. The dot product of two vectors is a measure of how aligned they are. If the vectors are very aligned (i.e., they have similar directions), the dot product will be high. If they are perpendicular, the dot product will be low.
+
+In the context of transformers, we use this concept to compare different parts of the input sequence. The model creates a set of ""attention weights"" for each position in the sequence, indicating how much attention it should pay to each position. These weights are calculated using a scaled dot product between the query and key vectors, and then a softmax function is applied to normalize these weights.
+
+Here’s a simplified version of how it works:
+
+1. **Query, Key, and Value Matrices**: For each position in the sequence, the model creates a query matrix, a key matrix, and a value matrix. The query matrix is based on the current position, the key matrix is based on all positions, and the value matrix is based on all positions.
+
+2. **Scaled Dot Product Attention**: The attention weights are calculated as the dot product of the query and key matrices, scaled by the square root of the key's dimension. This scaling helps to stabilize the learning process. The softmax function is then applied to these weights to ensure they sum up to 1, making them suitable for weighting the values.
+
+3. **Weighted Sum of Values**: The model then takes the weighted sum of the value matrices using the attention weights. This means that positions that have higher attention weights will have a greater influence on the final output.
+
+4. **Multi-Head Attention**: To handle longer sequences, transformers use a technique called multi-head attention. Instead of using one set of query, key, and value matrices, they use multiple sets. This allows the model to capture different aspects of the input sequence.
+
+By focusing on the most relevant parts of the input, attention helps the transformer model to better understand the context and make more accurate predictions.",39.57 seconds (smoke test)

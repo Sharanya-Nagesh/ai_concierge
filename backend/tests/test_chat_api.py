@@ -5,8 +5,17 @@ from app.services.llm_provider import LLMProviderError
 from app.services.llm_service import LLMService
 from app.services.chat_service import ChatService
 from app.models.message import Message, MessageSender
+from app.core.database import get_db
+from app.main import app
+from types import SimpleNamespace
+from app.services.preference_memory_service import PreferenceMemoryService
+from app.schemas.preference_extraction_schema import (
+    PreferenceExtractionResult,
+)
 
-
+from app.services.preference_extraction_service import (
+    PreferenceExtractionService,
+)
 
 
 
@@ -423,11 +432,367 @@ def test_chat_preserves_conversation_history(client: TestClient):
 
     assert messages[5]["sender"] == "assistant"
 
+
 def test_context_window_limits_messages(client):
+    # Create a ChatService without initializing its database dependencies.
+    service = ChatService.__new__(ChatService)
+
+    # Configure the context window to retain only 4 messages.
+    service.context_max_messages = 4
+
+    conversation_history = [
+        SimpleNamespace(sender="user", content="Message 1"),
+        SimpleNamespace(sender="assistant", content="Response 1"),
+        SimpleNamespace(sender="user", content="Message 2"),
+        SimpleNamespace(sender="assistant", content="Response 2"),
+        SimpleNamespace(sender="user", content="Message 3"),
+    ]
+
+    messages = service._build_conversation_context(
+        conversation_history
+    )
+
+    # Only the most recent 4 messages are considered.
+    # The first retained message is an assistant response,
+    # so it must be removed.
+    assert len(messages) == 3
+
+    assert messages[0] == {
+        "role": "user",
+        "content": "Message 2",
+    }
+
+    assert messages[1] == {
+        "role": "assistant",
+        "content": "Response 2",
+    }
+
+    assert messages[2] == {
+        "role": "user",
+        "content": "Message 3",
+    }
+
+
+def test_chat_includes_stored_preferences(
+    client,
+    monkeypatch,
+):
     user, headers = create_test_user(client)
 
-    service = ChatService(
-        db=next(
-            app.dependency_overrides[get_db]()
-        )
+    preference = SimpleNamespace(
+        preference_key="response_style",
+        canonical_value="concise",
     )
+
+    def mock_get_preferences(
+        self,
+        user_id,
+        scope=None,
+    ):
+        return [preference]
+
+    captured_messages = {}
+
+    def mock_generate_response(self, messages):
+        captured_messages["messages"] = messages
+        return "Personalized response"
+
+    monkeypatch.setattr(
+        PreferenceMemoryService,
+        "get_active_preferences",
+        mock_get_preferences,
+    )
+
+    monkeypatch.setattr(
+        LLMService,
+        "generate_response",
+        mock_generate_response,
+    )
+
+    response = client.post(
+        "/chat/",
+        headers=headers,
+        json={"message": "Explain RAG"},
+    )
+
+    assert response.status_code == 200
+
+    messages = captured_messages["messages"]
+
+    assert messages[0]["role"] == "system"
+    assert "response_style: concise" in messages[0]["content"]
+
+
+def test_chat_without_preferences_works_normally(
+    client,
+    monkeypatch,
+):
+    user, headers = create_test_user(client)
+
+    captured_messages = {}
+
+    def mock_get_preferences(
+        self,
+        user_id,
+        scope=None,
+    ):
+        return []
+
+    def mock_generate_response(self, messages):
+        captured_messages["messages"] = messages
+        return "Normal response"
+
+    monkeypatch.setattr(
+        PreferenceMemoryService,
+        "get_active_preferences",
+        mock_get_preferences,
+    )
+
+    monkeypatch.setattr(
+        LLMService,
+        "generate_response",
+        mock_generate_response,
+    )
+
+    response = client.post(
+        "/chat/",
+        headers=headers,
+        json={"message": "Hello"},
+    )
+
+    assert response.status_code == 200
+
+    messages = captured_messages["messages"]
+
+    assert messages[0]["role"] == "user"
+    assert messages[0]["content"] == "Hello"
+
+    assert not any(
+        message["role"] == "system"
+        for message in messages
+    )
+
+
+def test_chat_retrieves_preferences_for_correct_user(
+    client,
+    monkeypatch,
+):
+    user_a, headers_a = create_test_user(client)
+    user_b, headers_b = create_test_user(client)
+
+    user_preferences = {
+        user_a["id"]: [
+            SimpleNamespace(
+                preference_key="response_style",
+                canonical_value="concise",
+            )
+        ],
+        user_b["id"]: [
+            SimpleNamespace(
+                preference_key="response_style",
+                canonical_value="detailed",
+            )
+        ],
+    }
+
+    def mock_get_preferences(
+        self,
+        user_id,
+        scope=None,
+    ):
+        return user_preferences.get(str(user_id), [])
+
+    captured_messages = []
+
+    def mock_generate_response(self, messages):
+        captured_messages.append(messages)
+        return "Mock personalized response"
+
+    monkeypatch.setattr(
+        PreferenceMemoryService,
+        "get_active_preferences",
+        mock_get_preferences,
+    )
+
+    monkeypatch.setattr(
+        LLMService,
+        "generate_response",
+        mock_generate_response,
+    )
+
+    response_a = client.post(
+        "/chat/",
+        headers=headers_a,
+        json={"message": "Explain RAG"},
+    )
+
+    response_b = client.post(
+        "/chat/",
+        headers=headers_b,
+        json={"message": "Explain RAG"},
+    )
+
+    assert response_a.status_code == 200
+    assert response_b.status_code == 200
+
+    assert "response_style: concise" in (
+        captured_messages[0][0]["content"]
+    )
+
+    assert "response_style: detailed" in (
+        captured_messages[1][0]["content"]
+    )
+
+
+def test_chat_uses_preference_stored_in_database(
+    client,
+    monkeypatch,
+):
+    from uuid import UUID
+
+    user, headers = create_test_user(client)
+
+    # Obtain the test database session.
+    db_generator = app.dependency_overrides[get_db]()
+    db = next(db_generator)
+
+    try:
+        preference_service = PreferenceMemoryService(db)
+
+        preference_service.create_preference(
+            user_id=UUID(user["id"]),
+            preference_key="response_style",
+            canonical_value="concise",
+            original_utterance="I prefer concise explanations.",
+            scope="global",
+        )
+    finally:
+        db_generator.close()
+
+    # Capture the actual messages sent to the LLM service.
+    captured_messages = {}
+
+    def mock_generate_response(self, messages):
+        captured_messages["messages"] = messages
+        return "Personalized database response"
+
+    monkeypatch.setattr(
+        LLMService,
+        "generate_response",
+        mock_generate_response,
+    )
+
+    response = client.post(
+        "/chat/",
+        headers=headers,
+        json={"message": "Explain RAG"},
+    )
+
+    assert response.status_code == 200
+
+    messages = captured_messages["messages"]
+
+    assert messages[0]["role"] == "system"
+    assert "response_style: concise" in messages[0]["content"]
+
+    assert response.json()["assistant_message"] == (
+        "Personalized database response"
+    )
+
+
+def test_chat_automatically_extracts_and_uses_preference(
+    client,
+    monkeypatch,
+):
+    user, headers = create_test_user(client)
+
+    # Enable preference extraction for this test only.
+    monkeypatch.setenv(
+        "PREFERENCE_EXTRACTION_ENABLED",
+        "true",
+    )
+
+    # Simulate a successful extraction.
+    def mock_extract_preference(self, user_message):
+        return PreferenceExtractionResult(
+            action="create",
+            preference_key="response_style",
+            canonical_value="concise",
+            scope="global",
+            confidence=0.95,
+        )
+
+    monkeypatch.setattr(
+        PreferenceExtractionService,
+        "extract_preference",
+        mock_extract_preference,
+    )
+
+    captured_messages = {}
+
+    def mock_generate_response(self, messages):
+        captured_messages["messages"] = messages
+        return "Personalized response"
+
+    monkeypatch.setattr(
+        LLMService,
+        "generate_response",
+        mock_generate_response,
+    )
+
+    response = client.post(
+        "/chat/",
+        headers=headers,
+        json={
+            "message": "I prefer concise explanations."
+        },
+    )
+
+    assert response.status_code == 200
+
+    messages = captured_messages["messages"]
+
+    # Verify that the newly extracted preference
+    # reaches the LLM during the same chat request.
+    assert messages[0]["role"] == "system"
+
+    assert "response_style: concise" in (
+        messages[0]["content"]
+    )
+
+    assert response.json()["assistant_message"] == (
+        "Personalized response"
+    )
+
+def test_chat_continues_when_preference_extraction_fails(client, monkeypatch):
+    from app.services.preference_extraction_service import (
+        PreferenceExtractionService,
+        PreferenceExtractionError,
+    )
+
+    user, headers = create_test_user(client)
+    monkeypatch.setenv("PREFERENCE_EXTRACTION_ENABLED", "true")
+
+    def mock_extract_preference(self, user_message):
+        raise PreferenceExtractionError("Extraction failed")
+
+    monkeypatch.setattr(
+        PreferenceExtractionService,
+        "extract_preference",
+        mock_extract_preference,
+    )
+
+    monkeypatch.setattr(
+        LLMService,
+        "generate_response",
+        lambda self, messages: "Normal chat response",
+    )
+
+    response = client.post(
+        "/chat/",
+        headers=headers,
+        json={"message": "Hello, how are you?"},
+    )
+
+    assert response.status_code == 200
+    assert response.json()["assistant_message"] == "Normal chat response"

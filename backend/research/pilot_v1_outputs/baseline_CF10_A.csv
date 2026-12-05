@@ -1,0 +1,23 @@
+﻿run_id,test_case_id,condition,model,embedding_model,top_k,retrieved_memories,response,latency_note
+pilot_v1_qwen25_3b_20261126,CF10_A,baseline_smoke_test,qwen2.5:3b,nomic-embed-text,3,Later: Prefer concise technical explanations. || Prefer detailed technical explanations.,"Certainly! Indexing is a process used in databases and search engines to improve the speed and efficiency of data retrieval operations. Essentially, it involves creating an index, which is a data structure that allows for faster data retrieval operations over a database.
+
+Here’s a more detailed explanation:
+
+1. **Purpose of Indexing**: The primary purpose of indexing is to speed up the retrieval of data from a database. Without an index, a database management system (DBMS) would have to search through every single record in a table to find the information you need, which can be very time-consuming, especially for large datasets.
+
+2. **How Indexing Works**: When you create an index, you are essentially creating a separate data structure that contains pointers to the locations of data in the original table. This allows the DBMS to quickly locate the relevant data without having to scan the entire table.
+
+3. **Types of Indexes**: There are different types of indexes, such as:
+   - **B-tree Indexes**: These are commonly used in relational databases. They are balanced trees where each node contains pointers to child nodes and keys that are used to sort the data.
+   - **Hash Indexes**: These are used in some database systems, particularly for hash tables. They use a hash function to map keys to specific buckets, allowing for very fast lookups.
+   - **Spatial Indexes**: These are used in databases that handle spatial data, such as geographic information systems (GIS). They help in efficiently finding nearby data points.
+
+4. **Benefits of Indexing**: The main benefits of indexing include:
+   - **Speeding Up Queries**: Indexes can significantly reduce the time it takes to retrieve data, making queries faster.
+   - **Reducing Disk I/O**: By allowing the DBMS to quickly find the relevant data, indexes can reduce the amount of disk I/O operations, which can be a significant performance bottleneck.
+   - **Supporting Complex Queries**: Indexes can help support complex queries that might otherwise be slow or impossible to execute efficiently.
+
+5. **Drawbacks of Indexing**: While indexes are generally beneficial, they also have some drawbacks:
+   - **Increased Storage Requirements**: Indexes require additional storage space, which can be a concern for large databases.
+   - **Maintenance Overhead**: Indexes need to be maintained, which can involve updating them when data is inserted, updated, or deleted. This can be resource-intensive.
+   - **Index Fragmentation**: Over time, indexes can become fragmented, leading to slower performance. This is",48.87 seconds (smoke test)

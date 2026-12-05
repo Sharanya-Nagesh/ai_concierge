@@ -44,7 +44,10 @@ if not database_url:
         "Make sure it is defined in the backend/.env file."
     )
 
-config.set_main_option("sqlalchemy.url", database_url)
+config.set_main_option(
+    "sqlalchemy.url",
+    database_url.replace("%", "%%")
+)
 
 
 # ---------------------------------------------------------
