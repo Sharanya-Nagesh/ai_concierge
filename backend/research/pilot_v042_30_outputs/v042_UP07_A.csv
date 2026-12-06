@@ -1,0 +1,37 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_30,UP07_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""comparison_format"",
+      ""raw_dimension_text"": ""comparison_format"",
+      ""value"": ""bullet lists"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""GLOBAL"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""User: Please use bullet lists for comparisons instead.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The user has set the comparison format to bullet lists, which overrides the markdown tables preference.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""comparison_format"", ""raw_dimension_text"": ""comparison_format"", ""value"": ""bullet lists"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: Please use bullet lists for comparisons instead.""}], ""unresolved_conflicts"": [], ""reason"": ""The user has set the comparison format to bullet lists, which overrides the markdown tables preference.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""comparison_format"", ""raw_dimension_text"": """", ""value"": ""bullet lists"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: Please use bullet lists for comparisons instead."", ""event_order"": 0}]","{""resolved_preferences"": {""comparison_format"": {""value"": ""bullet lists"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""User: Please use bullet lists for comparisons instead.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Sure, here's a comparison of REST and GraphQL using bullet lists:
+
+- **REST (Representational State Transfer)**:
+  - Uses HTTP methods like GET, POST, PUT, DELETE for CRUD operations.
+  - Resources are accessed through URLs.
+  - Data is returned as JSON.
+  - Typically uses a fixed set of endpoints for each resource type.
+  - Less flexible in terms of data retrieval and querying.
+
+- **GraphQL**:
+  - Allows clients to request exactly the data they need, reducing the amount of data transferred.
+  - Uses a single endpoint for all data requests.
+  - Queries are written in a strongly-typed language.
+  - Offers a more flexible and powerful querying system.
+  - Can be more complex to set up and understand initially.
+
+Would you like to know more about any specific aspect of these technologies?",,16.415,0.0,17.192,33.607

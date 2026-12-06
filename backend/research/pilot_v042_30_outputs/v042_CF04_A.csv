@@ -1,0 +1,22 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_30,CF04_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The conversation history does not contain any preference events related to the current query.""
+}","{""events"": [], ""unresolved_conflicts"": [], ""reason"": ""The conversation history does not contain any preference events related to the current query.""}",[],0,False,[],"{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false}",{},[],False,False,"TCP, or Transmission Control Protocol, is a key component of the Internet's communication infrastructure. It is part of the TCP/IP suite, which is used for transmitting data over the internet. TCP is designed to provide reliable, ordered, and error-checked delivery of messages. It ensures that data is sent and received correctly, even in the face of network failures or congestion.
+
+Here's how it works in more detail:
+
+1. **Connection Establishment**: When a client wants to send data to a server, it sends a TCP segment (which includes a source and destination port number) to the server. The server responds with a TCP segment containing its own port number. This exchange establishes a connection between the client and the server.
+
+2. **Data Transmission**: Once the connection is established, data is sent in the form of segments. Each segment contains a sequence number, which is used to identify the order of the data packets. TCP also includes acknowledgment numbers, which the receiver sends back to the sender to confirm receipt of a segment. This mechanism helps in ensuring that the data is delivered in the correct order.
+
+3. **Flow Control**: TCP uses sliding windows to manage the flow of data. This helps in preventing the sender from overwhelming the receiver with too much data too quickly. The sender can send more data if it has received acknowledgments for the previous data it sent.
+
+4. **Error Correction**: TCP includes mechanisms for error detection and correction. If a segment is lost or corrupted, the receiver sends an acknowledgment back to the sender, which then retransmits the segment. This process is known as retransmission.
+
+5. **Congestion Control**: TCP uses a technique called congestion control to manage the flow of data in a way that prevents the network from becoming congested. This is crucial for maintaining the reliability and performance of the network.
+
+6. **Port Numbers**: TCP uses port numbers to identify the application that the data is intended for. This allows multiple applications to coexist on a single host and communicate over the network.
+
+TCP is a fundamental protocol for internet communication and is used in many applications, including HTTP (which uses TCP for web browsing), FTP, and many others. Despite its reliability, it can sometimes be a bottleneck in high-speed networks, leading to the development of protocols like UDP (User Datagram Protocol) which offer lower latency but no reliability guarantees.",,6.601,0.0,47.16,53.761

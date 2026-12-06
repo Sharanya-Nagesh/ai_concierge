@@ -1,0 +1,60 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_30,ST08_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""SET"",
+      ""raw_dimension_text"": """",
+      ""value"": ""I prefer explanations before code"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""GLOBAL"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""I prefer explanations before code.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The user has a preference for explanations before code, which applies to the current query.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""SET"", ""raw_dimension_text"": """", ""value"": ""I prefer explanations before code"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""I prefer explanations before code.""}], ""unresolved_conflicts"": [], ""reason"": ""The user has a preference for explanations before code, which applies to the current query.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""SET"", ""value"": ""I prefer explanations before code"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""I prefer explanations before code."", ""event_order"": 0}]","{""resolved_preferences"": {""OTHER"": {""value"": ""I prefer explanations before code"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""I prefer explanations before code.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Sure, I'd be happy to explain a stack implementation before we dive into the code. A stack is a data structure that follows the Last In, First Out (LIFO) principle. This means that the last element added to the stack will be the first one to be removed. Stacks are often implemented using arrays or linked lists, but for simplicity, we'll use a list in Python.
+
+Here's a basic implementation of a stack in Python:
+
+```python
+class Stack:
+    def __init__(self):
+        # Initialize an empty list to act as the stack
+        self.items = []
+
+    def is_empty(self):
+        # Check if the stack is empty
+        return len(self.items) == 0
+
+    def push(self, item):
+        # Add an item to the top of the stack
+        self.items.append(item)
+
+    def pop(self):
+        # Remove and return the top item of the stack
+        if not self.is_empty():
+            return self.items.pop()
+        else:
+            return None
+
+    def peek(self):
+        # Return the top item of the stack without removing it
+        if not self.is_empty():
+            return self.items[-1]
+        else:
+            return None
+
+    def size(self):
+        # Return the number of items in the stack
+        return len(self.items)
+```
+
+This stack class provides methods to check if the stack is empty, add items to the top (push), remove items from the top (pop), see what the top item is without removing it (peek), and get the total number of items in the stack (size).
+
+Would you like to see how these methods work together in action, or do you have any other questions about stacks or this implementation?",,17.002,0.0,33.794,50.796

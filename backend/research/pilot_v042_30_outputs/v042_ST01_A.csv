@@ -1,0 +1,45 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_30,ST01_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""SET"",
+      ""raw_dimension_text"": """",
+      ""value"": ""detailed explanations"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""GLOBAL"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""I prefer detailed explanations.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The user has a preference for detailed explanations that applies to the current query.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""SET"", ""raw_dimension_text"": """", ""value"": ""detailed explanations"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""I prefer detailed explanations.""}], ""unresolved_conflicts"": [], ""reason"": ""The user has a preference for detailed explanations that applies to the current query.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""SET"", ""value"": ""detailed explanations"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""I prefer detailed explanations."", ""event_order"": 0}]","{""resolved_preferences"": {""OTHER"": {""value"": ""detailed explanations"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""I prefer detailed explanations.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Recursion is a fundamental concept in mathematics and computer science where a function or a process is defined in terms of itself. Essentially, a recursive function or process solves a problem by breaking it down into smaller and smaller subproblems until it reaches a point where the solution is trivially easy. The solution to the original problem is then constructed by combining the solutions to these subproblems.
+
+Here’s a simple example to illustrate recursion: the factorial function, often denoted as n!. The factorial of a non-negative integer n is the product of all positive integers less than or equal to n. Mathematically, it can be defined as:
+
+n! = n * (n-1) * (n-2) * ... * 1
+
+For example, 5! = 5 * 4 * 3 * 2 * 1 = 120.
+
+In a recursive definition, the function calls itself with a simpler version of the original problem until it reaches a base case, which is a problem simple enough to be solved directly. For the factorial function, the base case is when n equals 0 or 1, in which case n! is 1.
+
+Let's see how a recursive function for calculating the factorial might look in Python:
+
+```python
+def factorial(n):
+    # Base case: if n is 0 or 1, return 1
+    if n == 0 or n == 1:
+        return 1
+    # Recursive case: n! = n * (n-1)!
+    else:
+        return n * factorial(n-1)
+```
+
+In this example, the function `factorial` calls itself with `n-1` until it reaches the base case. Each call to `factorial` builds up the solution by multiplying the current value of `n` with the result of the next call to `factorial`.
+
+Recursion is a powerful technique that can be used to solve a wide variety of problems, from sorting algorithms like quicksort and mergesort, to traversing tree and graph structures, and even in parsing and evaluating expressions in programming languages. However, it's important to note that not all problems are suitable for a recursive solution, and sometimes recursion can lead to inefficiencies or stack overflow errors if not managed carefully.",,32.513,0.0,50.551,83.065

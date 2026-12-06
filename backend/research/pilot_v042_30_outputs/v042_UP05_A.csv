@@ -1,0 +1,30 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_30,UP05_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""SESSION"",
+      ""raw_dimension_text"": ""during this session"",
+      ""value"": ""For future coding questions, show the complete solution directly."",
+      ""operation"": ""CLEAR"",
+      ""scope_kind"": ""SESSION"",
+      ""scope_target"": """",
+      ""validity_kind"": ""UNTIL_SCOPE_END"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""User: For future coding questions, show the complete solution directly.""
+    }
+  ],
+  ""unresolved_conflicts"": [
+    {
+      ""dimension"": ""SESSION"",
+      ""candidate_values"": [
+        ""For future coding questions, show the complete solution directly."",
+        ""Give hints before revealing solutions.""
+      ],
+      ""reason"": ""User has given two conflicting preferences for future coding questions.""
+    }
+  ],
+  ""reason"": ""User has given two conflicting preferences for future coding questions.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""SESSION"", ""raw_dimension_text"": ""during this session"", ""value"": ""For future coding questions, show the complete solution directly."", ""operation"": ""CLEAR"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: For future coding questions, show the complete solution directly.""}], ""unresolved_conflicts"": [{""dimension"": ""SESSION"", ""candidate_values"": [""For future coding questions, show the complete solution directly."", ""Give hints before revealing solutions.""], ""reason"": ""User has given two conflicting preferences for future coding questions.""}], ""reason"": ""User has given two conflicting preferences for future coding questions.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""during this session"", ""value"": ""For future coding questions, show the complete solution directly."", ""operation"": ""CLEAR"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: For future coding questions, show the complete solution directly."", ""event_order"": 0}]","{""resolved_preferences"": {}, ""ambiguous_dimensions"": [{""dimension"": ""OTHER"", ""events"": [{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""during this session"", ""value"": ""For future coding questions, show the complete solution directly."", ""operation"": ""CLEAR"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: For future coding questions, show the complete solution directly."", ""event_order"": 0}], ""reason"": ""Extractor marked unresolved conflict""}], ""clarification_required"": true}","{""E1"": true}",[],True,True,Could you specify if you prefer to solve the two sum problem with or without using additional data structures like hash maps?,,25.092,0.0,5.482,30.574

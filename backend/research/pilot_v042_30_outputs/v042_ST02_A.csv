@@ -1,0 +1,21 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_30,ST02_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""tone"",
+      ""raw_dimension_text"": """",
+      ""value"": ""concise"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""SESSION"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""Please use concise answers in general.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""Setting the tone for concise answers in the session.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""tone"", ""raw_dimension_text"": """", ""value"": ""concise"", ""operation"": ""SET"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Please use concise answers in general.""}], ""unresolved_conflicts"": [], ""reason"": ""Setting the tone for concise answers in the session.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""tone"", ""raw_dimension_text"": """", ""value"": ""concise"", ""operation"": ""SET"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Please use concise answers in general."", ""event_order"": 0}]","{""resolved_preferences"": {""tone"": {""value"": ""concise"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""Please use concise answers in general.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,API stands for Application Programming Interface. It's a set of rules and protocols for building software applications and services to enable communication between different software components.,,15.934,0.0,7.307,23.241

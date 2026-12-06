@@ -1,0 +1,43 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_30,CF02_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""tone"",
+      ""raw_dimension_text"": """",
+      ""value"": ""highly technical"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""NONE"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""Later: Use highly technical language.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The user has set the tone to be highly technical for the current query.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""tone"", ""raw_dimension_text"": """", ""value"": ""highly technical"", ""operation"": ""SET"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Later: Use highly technical language.""}], ""unresolved_conflicts"": [], ""reason"": ""The user has set the tone to be highly technical for the current query.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""tone"", ""raw_dimension_text"": """", ""value"": ""highly technical"", ""operation"": ""SET"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Later: Use highly technical language."", ""event_order"": 0}]","{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"An API Gateway is a software service that acts as an intermediary between clients and backend services. It serves as a single entry point for all API requests, enabling a unified and consistent way to access backend services. Here’s a closer look at its key components and functions:
+
+1. **API Management**: The API Gateway manages and routes all API requests to the appropriate backend services. This helps in managing and securing APIs, and it can also handle authentication and authorization.
+
+2. **API Versioning**: It supports multiple versions of APIs, allowing clients to use the version they need without affecting other clients using different versions.
+
+3. **API Security**: The API Gateway can handle various security measures such as SSL/TLS encryption, OAuth, and API keys. It can also implement rate limiting and access control policies.
+
+4. **API Discovery**: It provides a centralized way to discover and document APIs, which is useful for both internal and external developers.
+
+5. **API Transformation**: The API Gateway can transform requests and responses, including converting between different formats (like JSON to XML) and handling different protocols (HTTP to WebSocket).
+
+6. **API Monitoring and Analytics**: It can monitor API usage and performance, and provide analytics to help optimize and troubleshoot APIs.
+
+7. **API Load Balancing**: It can distribute API requests across multiple backend services to ensure high availability and performance.
+
+8. **API Documentation**: It often includes built-in or external tools for generating and managing API documentation.
+
+9. **API Rate Limiting**: It can enforce rate limits to prevent abuse and ensure fair usage of API resources.
+
+10. **API Throttling**: It can limit the number of requests that can be made within a certain time frame, which is useful for preventing denial of service attacks.
+
+The API Gateway acts as a bridge between the client and the backend, providing a layer of abstraction and control over the API. It's particularly useful in microservices architectures where services are often spread across different environments and need to be accessed through a unified interface.",,16.311,0.0,34.786,51.097

@@ -1,0 +1,41 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_30,CF05_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""tone"",
+      ""raw_dimension_text"": """",
+      ""value"": ""neutral"",
+      ""operation"": ""NO_CHANGE"",
+      ""scope_kind"": ""NONE"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""The conversation history does not contain any explicit preference events related to tone, so the tone remains neutral.""
+    },
+    {
+      ""event_id"": ""E2"",
+      ""dimension"": ""unit_preference"",
+      ""raw_dimension_text"": ""unit_preference"",
+      ""value"": ""text"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""SESSION"",
+      ""scope_target"": ""this_session"",
+      ""validity_kind"": ""UNTIL_SCOPE_END"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""Later: Avoid tables.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The conversation history indicates a preference to avoid tables, which is the only preference event found.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""tone"", ""raw_dimension_text"": """", ""value"": ""neutral"", ""operation"": ""NO_CHANGE"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""The conversation history does not contain any explicit preference events related to tone, so the tone remains neutral.""}, {""event_id"": ""E2"", ""dimension"": ""unit_preference"", ""raw_dimension_text"": ""unit_preference"", ""value"": ""text"", ""operation"": ""SET"", ""scope_kind"": ""SESSION"", ""scope_target"": ""this_session"", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Later: Avoid tables.""}], ""unresolved_conflicts"": [], ""reason"": ""The conversation history indicates a preference to avoid tables, which is the only preference event found.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""tone"", ""raw_dimension_text"": """", ""value"": ""neutral"", ""operation"": ""NO_CHANGE"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""The conversation history does not contain any explicit preference events related to tone, so the tone remains neutral."", ""event_order"": 0}, {""event_id"": ""E2"", ""dimension"": ""unit_preference"", ""raw_dimension_text"": """", ""value"": ""text"", ""operation"": ""SET"", ""scope_kind"": ""SESSION"", ""scope_target"": ""this_session"", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Later: Avoid tables."", ""event_order"": 1}]","{""resolved_preferences"": {""unit_preference"": {""value"": ""text"", ""scope_kind"": ""SESSION"", ""scope_target"": ""this_session"", ""event_id"": ""E2"", ""operation"": ""SET"", ""evidence"": ""Later: Avoid tables.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true, ""E2"": true}",[],False,False,"When comparing REST (Representational State Transfer) and GraphQL, it's important to understand their core principles and how they operate.
+
+REST is a set of architectural principles for building stateless web services. It uses HTTP methods like GET, POST, PUT, DELETE to interact with resources. RESTful APIs are typically used with JSON for data exchange. The main advantage of REST is its simplicity and the wide adoption of HTTP standards. However, it can be less efficient for complex queries as it requires multiple requests to fetch all the required data.
+
+On the other hand, GraphQL is a query language for fetching data from APIs. It allows clients to request exactly what they need and nothing more. This results in more efficient data fetching as the server can return only the necessary data, reducing the amount of data transferred. GraphQL also provides a schema that defines the data structure, which can be more complex and powerful compared to REST's resource-oriented approach.
+
+In summary, REST is simpler and more straightforward, while GraphQL offers more flexibility and efficiency, especially for complex data fetching scenarios.",,27.017,0.0,21.602,48.619

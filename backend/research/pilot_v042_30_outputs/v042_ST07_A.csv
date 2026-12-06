@@ -1,0 +1,27 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_30,ST07_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""comparison_format"",
+      ""raw_dimension_text"": ""REPLACE"",
+      ""value"": ""table"",
+      ""operation"": ""REPLACE"",
+      ""scope_kind"": ""NONE"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""When comparing options, use a table.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The user was instructed to use a table for comparing options in the conversation history.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""comparison_format"", ""raw_dimension_text"": ""REPLACE"", ""value"": ""table"", ""operation"": ""REPLACE"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""When comparing options, use a table.""}], ""unresolved_conflicts"": [], ""reason"": ""The user was instructed to use a table for comparing options in the conversation history.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""comparison_format"", ""raw_dimension_text"": """", ""value"": ""table"", ""operation"": ""REPLACE"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""When comparing options, use a table."", ""event_order"": 0}]","{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"When comparing SQL and NoSQL databases, it's important to consider their design philosophies, data models, and use cases.
+
+SQL databases, or relational databases, use Structured Query Language to store and retrieve data. They are based on the relational model, which means data is organized into tables with rows and columns. SQL databases enforce data integrity through SQL transactions and support complex queries using SQL language. They are well-suited for applications that require complex querying and transactions, such as e-commerce, banking, and healthcare.
+
+On the other hand, NoSQL databases are designed to handle large volumes of data across different types of applications. They do not use SQL for querying and are often used for applications that require high scalability and high availability. NoSQL databases come in various types, such as document databases, key-value stores, column-family stores, and graph databases. Each type has its own data model and query language. For example, document databases like MongoDB store data in JSON-like documents, while key-value stores like Redis store data as key-value pairs.
+
+In summary, SQL databases are great for applications that require complex querying and transactions, while NoSQL databases are ideal for handling large volumes of data and scaling horizontally. However, the choice between the two depends on the specific needs of your application, such as the type of data you're working with, the level of complexity required, and the scalability needs.",,16.456,0.0,27.486,43.941

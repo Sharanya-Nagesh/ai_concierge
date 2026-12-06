@@ -1,0 +1,41 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_30,CF07_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""session"",
+      ""raw_dimension_text"": ""during this session"",
+      ""value"": """",
+      ""operation"": ""CLEAR"",
+      ""scope_kind"": ""SESSION"",
+      ""scope_target"": """",
+      ""validity_kind"": ""UNTIL_SESSION_END"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""UNKNOWN"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""Give hints first.""
+    },
+    {
+      ""event_id"": ""E2"",
+      ""dimension"": ""session"",
+      ""raw_dimension_text"": ""during this session"",
+      ""value"": """",
+      ""operation"": ""CLEAR"",
+      ""scope_kind"": ""SESSION"",
+      ""scope_target"": """",
+      ""validity_kind"": ""UNTIL_SESSION_END"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""UNKNOWN"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""Later: Show complete answers.""
+    }
+  ],
+  ""unresolved_conflicts"": [
+    {
+      ""dimension"": ""session"",
+      ""candidate_values"": [""CLEAR""],
+      ""reason"": ""Two CLEAR events for the same session duration.""
+    }
+  ],
+  ""reason"": ""The session preferences are conflicting and not resolved.""
+}","{""events"": [], ""unresolved_conflicts"": [], ""reason"": ""Extraction failed; fail closed.""}","[""ValueError: events[0] invalid validity_kind"", ""ValueError: events[0] invalid validity_kind""]",2,True,[],"{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false}",{},[],False,False,"Sure, I can help you solve a dynamic programming problem. Could you please specify which problem you're interested in? What are the details?",,58.355,0.0,6.3,64.656

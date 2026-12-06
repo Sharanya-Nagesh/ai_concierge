@@ -1,0 +1,41 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_30,UP06_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""addressing_style"",
+      ""raw_dimension_text"": ""Use simple analogies."",
+      ""value"": ""empty"",
+      ""operation"": ""CLEAR"",
+      ""scope_kind"": ""NONE"",
+      ""scope_target"": """",
+      ""validity_kind"": ""UNKNOWN"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""UNKNOWN"",
+      ""applies_to_current_query"": false,
+      ""evidence"": ""User: Use simple analogies.""
+    },
+    {
+      ""event_id"": ""E2"",
+      ""dimension"": ""addressing_style"",
+      ""raw_dimension_text"": ""Avoid analogies; use precise technical explanations."",
+      ""value"": ""empty"",
+      ""operation"": ""CLEAR"",
+      ""scope_kind"": ""NONE"",
+      ""scope_target"": """",
+      ""validity_kind"": ""UNKNOWN"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""UNKNOWN"",
+      ""applies_to_current_query"": false,
+      ""evidence"": ""User: Avoid analogies; use precise technical explanations.""
+    }
+  ],
+  ""unresolved_conflicts"": [
+    {
+      ""dimension"": ""addressing_style"",
+      ""candidate_values"": [""Use simple analogies."", ""Avoid analogies; use precise technical explanations.""],
+      ""reason"": ""User provided conflicting preferences for addressing style.""
+    }
+  ],
+  ""reason"": ""User provided conflicting preferences for addressing style.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""addressing_style"", ""raw_dimension_text"": ""Use simple analogies."", ""value"": ""empty"", ""operation"": ""CLEAR"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""UNKNOWN"", ""validity_condition"": """", ""temporal_status"": ""UNKNOWN"", ""applies_to_current_query"": false, ""evidence"": ""User: Use simple analogies.""}, {""event_id"": ""E2"", ""dimension"": ""addressing_style"", ""raw_dimension_text"": ""Avoid analogies; use precise technical explanations."", ""value"": ""empty"", ""operation"": ""CLEAR"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""UNKNOWN"", ""validity_condition"": """", ""temporal_status"": ""UNKNOWN"", ""applies_to_current_query"": false, ""evidence"": ""User: Avoid analogies; use precise technical explanations.""}], ""unresolved_conflicts"": [{""dimension"": ""addressing_style"", ""candidate_values"": [""Use simple analogies."", ""Avoid analogies; use precise technical explanations.""], ""reason"": ""User provided conflicting preferences for addressing style.""}], ""reason"": ""User provided conflicting preferences for addressing style.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""addressing_style"", ""raw_dimension_text"": """", ""value"": ""empty"", ""operation"": ""CLEAR"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""UNKNOWN"", ""validity_condition"": """", ""temporal_status"": ""UNKNOWN"", ""applies_to_current_query"": false, ""evidence"": ""User: Use simple analogies."", ""event_order"": 0}, {""event_id"": ""E2"", ""dimension"": ""addressing_style"", ""raw_dimension_text"": """", ""value"": ""empty"", ""operation"": ""CLEAR"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""UNKNOWN"", ""validity_condition"": """", ""temporal_status"": ""UNKNOWN"", ""applies_to_current_query"": false, ""evidence"": ""User: Avoid analogies; use precise technical explanations."", ""event_order"": 1}]","{""resolved_preferences"": {}, ""ambiguous_dimensions"": [{""dimension"": ""addressing_style"", ""events"": [], ""reason"": ""User provided conflicting preferences for addressing style.""}], ""clarification_required"": true}","{""E1"": false, ""E2"": false}",[],True,True,Could you specify if you prefer a technical or an overview-level explanation for database indexing?,,34.753,0.0,3.869,38.622
