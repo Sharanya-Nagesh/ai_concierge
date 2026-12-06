@@ -1,0 +1,20 @@
+﻿run_id,test_case_id,model,controller_version,extracted_preference_state,final_answer,response,parse_error,answer_error,extraction_seconds,answer_seconds,runtime_seconds
+pilot_v041_70,UP07_A,qwen2.5:3b,prompt_state_controller_v0.4.1,"{""preference_key"": ""presentation_style"", ""active_value"": ""bullet lists"", ""scope"": ""task"", ""status"": ""active"", ""clarification_question"": """", ""superseded_values"": [""markdown tables""], ""expired_values"": [""none""], ""evidence"": [""User: Use markdown tables for comparisons."", ""User: Please use bullet lists for comparisons instead.""], ""reason"": ""User has explicitly requested to use bullet lists for comparisons.""}","Sure, here is a comparison of REST and GraphQL using bullet lists:
+
+- REST:
+  - Uses HTTP methods (GET, POST, PUT, DELETE)
+  - Requests are typically simple and stateless
+  - Suitable for simple, static APIs
+- GraphQL:
+  - Allows for more complex queries
+  - Provides a single endpoint for all data requests
+  - Offers a more flexible and efficient querying mechanism","Sure, here is a comparison of REST and GraphQL using bullet lists:
+
+- REST:
+  - Uses HTTP methods (GET, POST, PUT, DELETE)
+  - Requests are typically simple and stateless
+  - Suitable for simple, static APIs
+- GraphQL:
+  - Allows for more complex queries
+  - Provides a single endpoint for all data requests
+  - Offers a more flexible and efficient querying mechanism",,,11.861,10.079,21.94

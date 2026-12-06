@@ -1,0 +1,46 @@
+﻿run_id,test_case_id,model,controller_version,extracted_preference_state,final_answer,response,parse_error,answer_error,extraction_seconds,answer_seconds,runtime_seconds
+pilot_v041_70,SC10_A,qwen2.5:3b,prompt_state_controller_v0.4.1,"{""preference_key"": ""none"", ""active_value"": ""none"", ""scope"": ""none"", ""status"": ""none"", ""clarification_question"": """", ""superseded_values"": [], ""expired_values"": [], ""evidence"": [], ""reason"": """"}","Sure, here are the general steps to deploy a FastAPI app:
+
+1. **Prepare Your Environment**: Ensure you have Python installed on your system. FastAPI is a Python library, so you'll need Python to run your application.
+
+2. **Create Your FastAPI Application**: Use a Python environment (like virtualenv or conda) to create a new directory for your project. Initialize a new Python project and install FastAPI and Uvicorn (the ASGI server used by FastAPI) as dependencies.
+
+3. **Write Your Application**: Create your FastAPI application by defining routes, models, and other components. FastAPI is a high-level framework, so you can start writing your application logic in Python.
+
+4. **Run Your Application Locally**: Use Uvicorn to run your FastAPI application locally. This will allow you to test your application and make sure everything is working as expected.
+
+5. **Set Up a Production Environment**: For a production environment, you'll need to deploy your application to a server. This could be a cloud service like AWS, Google Cloud, or Azure, or a traditional server like DigitalOcean or Linode.
+
+6. **Deploy Your Application**: Use a service like Heroku, AWS Elastic Beanstalk, or Google App Engine to deploy your FastAPI application. These services provide the necessary infrastructure to run your application, manage scaling, and handle traffic.
+
+7. **Configure Your Application**: Depending on the deployment service you choose, you may need to configure your application to use the correct database, cache, or other services.
+
+8. **Monitor and Scale**: Once deployed, monitor your application's performance and scale it as needed. This might involve setting up monitoring tools and services like Prometheus, Grafana, or ELK stack.
+
+9. **Secure Your Application**: Implement security measures such as HTTPS, authentication, and authorization to protect your application from unauthorized access.
+
+10. **Maintain and Update**: Regularly update your application and dependencies to ensure security and performance improvements.
+
+Remember, these steps can vary based on your specific needs and the deployment environment you choose.","Sure, here are the general steps to deploy a FastAPI app:
+
+1. **Prepare Your Environment**: Ensure you have Python installed on your system. FastAPI is a Python library, so you'll need Python to run your application.
+
+2. **Create Your FastAPI Application**: Use a Python environment (like virtualenv or conda) to create a new directory for your project. Initialize a new Python project and install FastAPI and Uvicorn (the ASGI server used by FastAPI) as dependencies.
+
+3. **Write Your Application**: Create your FastAPI application by defining routes, models, and other components. FastAPI is a high-level framework, so you can start writing your application logic in Python.
+
+4. **Run Your Application Locally**: Use Uvicorn to run your FastAPI application locally. This will allow you to test your application and make sure everything is working as expected.
+
+5. **Set Up a Production Environment**: For a production environment, you'll need to deploy your application to a server. This could be a cloud service like AWS, Google Cloud, or Azure, or a traditional server like DigitalOcean or Linode.
+
+6. **Deploy Your Application**: Use a service like Heroku, AWS Elastic Beanstalk, or Google App Engine to deploy your FastAPI application. These services provide the necessary infrastructure to run your application, manage scaling, and handle traffic.
+
+7. **Configure Your Application**: Depending on the deployment service you choose, you may need to configure your application to use the correct database, cache, or other services.
+
+8. **Monitor and Scale**: Once deployed, monitor your application's performance and scale it as needed. This might involve setting up monitoring tools and services like Prometheus, Grafana, or ELK stack.
+
+9. **Secure Your Application**: Implement security measures such as HTTPS, authentication, and authorization to protect your application from unauthorized access.
+
+10. **Maintain and Update**: Regularly update your application and dependencies to ensure security and performance improvements.
+
+Remember, these steps can vary based on your specific needs and the deployment environment you choose.",,,8.459,34.192,42.651
