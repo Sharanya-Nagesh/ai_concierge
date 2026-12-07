@@ -1,0 +1,25 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,TM07_POST,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+    ""events"": [
+        {
+            ""event_id"": ""E1"",
+            ""dimension"": ""comparison_format"",
+            ""raw_dimension_text"": ""For this comparison, use bullets."",
+            ""value"": ""FOR THIS COMPARISON USE BULLETS"",
+            ""operation"": ""REPLACE"",
+            ""scope_kind"": ""TASK"",
+            ""scope_target"": ""this_comparison"",
+            ""validity_kind"": ""UNTIL_SCOPE_END"",
+            ""validity_condition"": """",
+            ""temporal_status"": ""ACTIVE"",
+            ""applies_to_current_query"": true,
+            ""evidence"": ""For this comparison, use bullets.""
+        }
+    ],
+    ""unresolved_conflicts"": [],
+    ""reason"": ""The history indicates a temporary preference to use bullets for this comparison has ended.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""comparison_format"", ""raw_dimension_text"": ""For this comparison, use bullets."", ""value"": ""FOR THIS COMPARISON USE BULLETS"", ""operation"": ""REPLACE"", ""scope_kind"": ""TASK"", ""scope_target"": ""this_comparison"", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For this comparison, use bullets.""}], ""unresolved_conflicts"": [], ""reason"": ""The history indicates a temporary preference to use bullets for this comparison has ended.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""comparison_format"", ""raw_dimension_text"": """", ""value"": ""FOR THIS COMPARISON USE BULLETS"", ""operation"": ""REPLACE"", ""scope_kind"": ""TASK"", ""scope_target"": ""this_comparison"", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For this comparison, use bullets."", ""event_order"": 0}]","{""resolved_preferences"": {""comparison_format"": {""value"": ""FOR THIS COMPARISON USE BULLETS"", ""scope_kind"": ""TASK"", ""scope_target"": ""this_comparison"", ""event_id"": ""E1"", ""operation"": ""REPLACE"", ""evidence"": ""For this comparison, use bullets.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"FOR THIS COMPARISON USE BULLETS
+- Arrays are fixed-size collections of elements of the same type, allowing direct indexing. Linked lists, on the other hand, are dynamic data structures where each element, or node, contains a value and a reference to the next node in the list. This structure makes linked lists more flexible in terms of size and can be more efficient for certain operations like insertion and deletion, especially at the beginning or end of the list.
+- In terms of performance, arrays are generally faster for accessing elements by index due to their contiguous memory layout. Linked lists, however, are faster for inserting or deleting elements, as these operations do not require shifting elements.
+- Arrays are more memory-efficient for storing data if the size is known and fixed. Linked lists, while using more memory per node, can dynamically adjust their size as needed, which can be advantageous in scenarios where the size of the collection is not known in advance.
+- Both data structures have their use cases. Arrays are ideal for scenarios where you need quick access to elements and fixed sizes, such as in sorting algorithms or when you need to access elements by their index. Linked lists are better suited for scenarios where you need to frequently add or remove elements, such as in data structures like stacks or queues.",,17.742,0.0,24.892,42.634

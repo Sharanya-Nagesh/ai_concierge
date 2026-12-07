@@ -1,0 +1,33 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,SC04_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""topic_focus"",
+      ""raw_dimension_text"": ""explain time complexity"",
+      ""value"": ""explain merge sort"",
+      ""operation"": ""REPLACE"",
+      ""scope_kind"": ""GLOBAL"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""For interview preparation, explain time complexity. For casual questions, no need.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The preference for explaining time complexity has been replaced with a preference for explaining merge sort for the current query.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""topic_focus"", ""raw_dimension_text"": ""explain time complexity"", ""value"": ""explain merge sort"", ""operation"": ""REPLACE"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For interview preparation, explain time complexity. For casual questions, no need.""}], ""unresolved_conflicts"": [], ""reason"": ""The preference for explaining time complexity has been replaced with a preference for explaining merge sort for the current query.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""explain time complexity"", ""value"": ""explain merge sort"", ""operation"": ""REPLACE"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For interview preparation, explain time complexity. For casual questions, no need."", ""event_order"": 0}]","{""resolved_preferences"": {""OTHER"": {""value"": ""explain merge sort"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""event_id"": ""E1"", ""operation"": ""REPLACE"", ""evidence"": ""For interview preparation, explain time complexity. For casual questions, no need.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Certainly! Merge sort is a highly efficient, general-purpose, comparison-based sorting algorithm. It falls under the category of divide-and-conquer algorithms, which means it breaks down a problem into two or more sub-problems of the same or related type, until these become simple enough to be solved directly. In the case of merge sort, the problem is a list of items to be sorted.
+
+The algorithm works by recursively dividing the list of items into two halves until each half contains a single item. Then, it merges those sublists in a way that results in a sorted list. This merging process is where the name ""merge sort"" comes from, as it involves merging or combining two sorted lists into one sorted list.
+
+Here's a step-by-step breakdown of how merge sort operates:
+
+1. **Divide**: If the list is empty or has one element, it is already sorted. Otherwise, divide the list into two halves.
+2. **Conquer**: Recursively sort the two halves.
+3. **Combine**: Merge the two sorted halves into one sorted list.
+
+The time complexity of merge sort is O(n log n), where n is the number of elements in the list. This is because the list is divided into halves (log n divisions) and each division requires merging n elements. This makes it very efficient for large datasets, although its performance is not as good as O(n log n) for small datasets due to the overhead of recursive calls and merging.
+
+Merge sort is particularly useful for educational purposes and interviews because it is easy to understand and implement, and it has a predictable and consistent performance. It is also stable, meaning that it does not change the relative order of elements with equal keys.",,17.715,0.0,288.424,306.139

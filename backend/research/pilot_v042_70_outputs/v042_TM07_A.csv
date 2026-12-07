@@ -1,0 +1,35 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,TM07_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""format"",
+      ""raw_dimension_text"": ""format"",
+      ""value"": ""BULLETS"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""SESSION"",
+      ""scope_target"": """",
+      ""validity_kind"": ""UNTIL_SCOPE_END"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""For this comparison, use bullets.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""Setting the format to BULLETS for the current query.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""format"", ""raw_dimension_text"": ""format"", ""value"": ""BULLETS"", ""operation"": ""SET"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For this comparison, use bullets.""}], ""unresolved_conflicts"": [], ""reason"": ""Setting the format to BULLETS for the current query.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""format"", ""raw_dimension_text"": """", ""value"": ""BULLETS"", ""operation"": ""SET"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For this comparison, use bullets."", ""event_order"": 0}]","{""resolved_preferences"": {""format"": {""value"": ""BULLETS"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""For this comparison, use bullets.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Sure, let's compare arrays and linked lists using bullets:
+
+- **Arrays**:
+  - Arrays are contiguous blocks of memory that store elements of the same type.
+  - Access to elements is fast, as elements are stored in a continuous sequence.
+  - Insertions and deletions can be costly, as they often require shifting elements.
+  - They are efficient for sequential access and random access.
+
+- **Linked Lists**:
+  - Linked lists consist of nodes where each node contains a value and a reference (or pointer) to the next node.
+  - Insertions and deletions are efficient as they do not require shifting elements.
+  - However, accessing elements requires traversing the list, which can be slower.
+  - They are efficient for insertion and deletion operations but less efficient for random access.
+
+Would you like to compare these further or have additional information on either?",,17.937,0.0,17.45,35.386

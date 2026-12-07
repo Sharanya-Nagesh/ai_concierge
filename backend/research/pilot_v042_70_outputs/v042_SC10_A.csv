@@ -1,0 +1,60 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,SC10_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""format"",
+      ""raw_dimension_text"": """",
+      ""value"": ""REPLACE"",
+      ""operation"": ""REPLACE"",
+      ""scope_kind"": ""NONE"",
+      ""scope_target"": """",
+      ""validity_kind"": ""UNKNOWN"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""UNKNOWN"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""For comparisons, use a table. For step-by-step instructions, use numbered lists.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""Setting the format to REPLACE based on the provided guidelines.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""format"", ""raw_dimension_text"": """", ""value"": ""REPLACE"", ""operation"": ""REPLACE"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""UNKNOWN"", ""validity_condition"": """", ""temporal_status"": ""UNKNOWN"", ""applies_to_current_query"": true, ""evidence"": ""For comparisons, use a table. For step-by-step instructions, use numbered lists.""}], ""unresolved_conflicts"": [], ""reason"": ""Setting the format to REPLACE based on the provided guidelines.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""format"", ""raw_dimension_text"": """", ""value"": ""REPLACE"", ""operation"": ""REPLACE"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""UNKNOWN"", ""validity_condition"": """", ""temporal_status"": ""UNKNOWN"", ""applies_to_current_query"": true, ""evidence"": ""For comparisons, use a table. For step-by-step instructions, use numbered lists."", ""event_order"": 0}]","{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Sure, here are the general steps to deploy a FastAPI app:
+
+1. **Prepare Your Environment**: Ensure you have Python installed on your system. FastAPI is a Python framework, so you'll need Python to run it.
+
+2. **Set Up Your FastAPI Project**: Create a new directory for your project and initialize a virtual environment. Install FastAPI and Uvicorn (the ASGI server) using pip. Here's a basic example of how to set up a project:
+   ```bash
+   mkdir my_fastapi_app
+   cd my_fastapi_app
+   python -m venv venv
+   source venv/bin/activate  # On Windows use venv\Scripts\activate
+   pip install fastapi uvicorn
+   ```
+
+3. **Create Your API Endpoints**: Use FastAPI to define your API endpoints. FastAPI automatically generates a Swagger UI for your API. Here's a simple example:
+   ```python
+   from fastapi import FastAPI
+   app = FastAPI()
+
+   @app.get(""/"")
+   def read_root():
+       return {""message"": ""Hello, World!""}
+   ```
+
+4. **Run Your Application Locally**: Use Uvicorn to run your FastAPI application. This will start a development server that you can use to test your API locally.
+   ```bash
+   uvicorn my_fastapi_app.main:app --reload  # Replace 'my_fastapi_app.main' with your actual file name
+   ```
+   The `--reload` flag is useful for development, as it will automatically restart the server when you make changes to your code.
+
+5. **Deploy Your Application**: There are several ways to deploy a FastAPI app, including using cloud services like AWS, Google Cloud, or Azure, or using a containerization service like Docker and Kubernetes. Here are some common methods:
+
+   - **Using a Cloud Service**: You can deploy your FastAPI app on a cloud service like AWS, Google Cloud, or Azure. These services provide managed solutions for deploying and scaling applications. You'll need to set up a service (like a serverless function or a containerized app) and configure it to use your FastAPI app.
+
+   - **Using Docker and Kubernetes**: You can containerize your FastAPI app and deploy it using Docker and Kubernetes. This approach is popular for production environments. You'll need to create a Docker image of your app and a Kubernetes deployment configuration file. Kubernetes will manage the deployment, scaling, and scaling of your app.
+
+6. **Monitor and Scale**: Once your app is deployed, you'll need to monitor its performance and scale it as needed. This might involve setting up monitoring tools like Prometheus and Grafana, and using Kubernetes to manage scaling.
+
+7. **Security and Compliance**: Ensure your application is secure and compliant with relevant regulations. This might involve implementing security measures like authentication, encryption, and logging, and ensuring your application complies with data protection regulations like GDPR.
+
+Remember, the specific steps and tools you use will depend on your deployment environment and requirements.",,15.871,0.0,51.329,67.2

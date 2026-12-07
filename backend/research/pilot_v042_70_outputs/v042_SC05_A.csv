@@ -1,0 +1,29 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,SC05_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""unit_preference"",
+      ""raw_dimension_text"": ""unit_preference"",
+      ""value"": ""For Sanskrit topics, include transliteration. For other topics, use normal script only."",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""GLOBAL"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""For Sanskrit topics, include transliteration. For other topics, use normal script only.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The system has a preference set for including transliteration for Sanskrit topics and using normal script for other topics.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""unit_preference"", ""raw_dimension_text"": ""unit_preference"", ""value"": ""For Sanskrit topics, include transliteration. For other topics, use normal script only."", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For Sanskrit topics, include transliteration. For other topics, use normal script only.""}], ""unresolved_conflicts"": [], ""reason"": ""The system has a preference set for including transliteration for Sanskrit topics and using normal script for other topics.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""unit_preference"", ""raw_dimension_text"": """", ""value"": ""For Sanskrit topics, include transliteration. For other topics, use normal script only."", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For Sanskrit topics, include transliteration. For other topics, use normal script only."", ""event_order"": 0}]","{""resolved_preferences"": {""unit_preference"": {""value"": ""For Sanskrit topics, include transliteration. For other topics, use normal script only."", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""For Sanskrit topics, include transliteration. For other topics, use normal script only.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Certainly! Let's delve into a Sanskrit grammatical term: ""Nirukta"". Nirukta is a branch of Sanskrit etymology, which is the study of the origin and meaning of words. It is a part of the larger field of Vyakarana, which is the study of Sanskrit grammar.
+
+In Nirukta, scholars explore the etymology of words, often by tracing their roots back to ancient languages or by examining the historical development of words. This field is crucial for understanding the evolution of Sanskrit and its relationship with other languages.
+
+To give you a more concrete example, consider the word ""deva"" (god). In Nirukta, scholars might investigate how this term evolved from earlier forms, such as ""deva"" in Vedic Sanskrit, to its modern usage. They might also explore how this term was used in different contexts throughout Sanskrit literature.
+
+Transliteration: देव (deva)
+
+This term is particularly important for Sanskrit scholars and students interested in the linguistic history of the language.",,17.789,0.0,19.36,37.149

@@ -1,0 +1,29 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,CF09_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""tone"",
+      ""raw_dimension_text"": """",
+      ""value"": ""NEGATIVE"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""NONE"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""Later: Use Kannada.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The user's tone preference is set to NEGATIVE, which is not suitable for the current query about explaining photosynthesis.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""tone"", ""raw_dimension_text"": """", ""value"": ""NEGATIVE"", ""operation"": ""SET"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Later: Use Kannada.""}], ""unresolved_conflicts"": [], ""reason"": ""The user's tone preference is set to NEGATIVE, which is not suitable for the current query about explaining photosynthesis.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""tone"", ""raw_dimension_text"": """", ""value"": ""NEGATIVE"", ""operation"": ""SET"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Later: Use Kannada."", ""event_order"": 0}]","{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Photosynthesis is a fundamental biological process that occurs in plants, algae, and some bacteria. It's the method by which these organisms convert light energy, usually from the sun, into chemical energy stored in glucose, a type of sugar. This process is crucial for life on Earth as it provides the primary energy source for nearly all ecosystems.
+
+The process of photosynthesis can be divided into two main stages: the light-dependent reactions and the light-independent reactions (also known as the Calvin cycle).
+
+1. **Light-Dependent Reactions**: These reactions occur in the thylakoid membranes of chloroplasts. Light energy is captured by chlorophyll and other pigments, which then uses this energy to split water molecules (H2O) into oxygen (O2), protons, and electrons. The oxygen is released as a byproduct, while the electrons and protons are used to generate ATP (adenosine triphosphate) and NADPH (nicotinamide adenine dinucleotide phosphate). These are energy-rich molecules that are used in the next stage of photosynthesis.
+
+2. **Light-Independent Reactions (Calvin Cycle)**: This stage occurs in the stroma of the chloroplasts. It doesn't directly require light, but it uses the ATP and NADPH produced in the light-dependent reactions. The Calvin cycle involves a series of enzymatic reactions that ultimately lead to the production of glucose. The cycle starts with the fixation of carbon dioxide (CO2) into a five-carbon sugar called ribulose bisphosphate (RuBP). Through a series of chemical transformations, this carbon is incorporated into glucose and other organic molecules that can be used by the plant for energy and growth.
+
+Photosynthesis is not only vital for the survival of plants but also plays a significant role in maintaining the Earth's atmosphere. The oxygen produced during photosynthesis is essential for the survival of most life forms, including humans. Additionally, the glucose produced can be used by the plant itself for energy and growth, or it can be converted into other organic compounds that the plant can use for building its tissues.",,17.281,0.0,38.995,56.276

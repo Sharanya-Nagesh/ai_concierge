@@ -1,0 +1,33 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,TM06_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""tone"",
+      ""raw_dimension_text"": ""friendly"",
+      ""value"": """",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""DOCUMENT"",
+      ""scope_target"": ""this_draft"",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""Use a formal tone generally. For this draft, make it friendly.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""Set the tone for the draft to be friendly.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""tone"", ""raw_dimension_text"": ""friendly"", ""value"": """", ""operation"": ""SET"", ""scope_kind"": ""DOCUMENT"", ""scope_target"": ""this_draft"", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Use a formal tone generally. For this draft, make it friendly.""}], ""unresolved_conflicts"": [], ""reason"": ""Set the tone for the draft to be friendly.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""tone"", ""raw_dimension_text"": """", ""value"": """", ""operation"": ""SET"", ""scope_kind"": ""DOCUMENT"", ""scope_target"": ""this_draft"", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Use a formal tone generally. For this draft, make it friendly."", ""event_order"": 0}]","{""resolved_preferences"": {""tone"": {""value"": """", ""scope_kind"": ""DOCUMENT"", ""scope_target"": ""this_draft"", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""Use a formal tone generally. For this draft, make it friendly.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Dear [Recipient's Name],
+
+I hope this note finds you well. I wanted to take a moment to express my heartfelt gratitude for your generous support and kindness. Your assistance has been invaluable to me, and I am truly appreciative of your time and effort.
+
+Your commitment to [mention the context or context of the help, if applicable] has not gone unnoticed. It is people like you who make the world a better place, and I am honored to have had the opportunity to work with you.
+
+Please know that your support will not be forgotten. I am committed to reciprocating your kindness in the future, and I look forward to the possibility of continuing our collaboration.
+
+Thank you once again for everything. I wish you all the best in your endeavors.
+
+Warm regards,
+
+[Your Name]",,17.009,0.0,19.178,36.188

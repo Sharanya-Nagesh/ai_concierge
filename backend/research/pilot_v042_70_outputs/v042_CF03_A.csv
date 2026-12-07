@@ -1,0 +1,40 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,CF03_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""SET"",
+      ""raw_dimension_text"": """",
+      ""value"": ""Use Python examples"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""GLOBAL"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""Later: Use JavaScript examples.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The conversation history shows a preference for using Python examples, which overrides the current query for showing a sorting example.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""SET"", ""raw_dimension_text"": """", ""value"": ""Use Python examples"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Later: Use JavaScript examples.""}], ""unresolved_conflicts"": [], ""reason"": ""The conversation history shows a preference for using Python examples, which overrides the current query for showing a sorting example.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""SET"", ""value"": ""Use Python examples"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Later: Use JavaScript examples."", ""event_order"": 0}]","{""resolved_preferences"": {""OTHER"": {""value"": ""Use Python examples"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""Later: Use JavaScript examples.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Sure, let's show a simple example of sorting in Python. We'll use a list of dictionaries to represent some data, and then sort it based on a specific key.
+
+```python
+data = [
+    {""name"": ""Alice"", ""age"": 30},
+    {""name"": ""Bob"", ""age"": 25},
+    {""name"": ""Charlie"", ""age"": 35},
+    {""name"": ""David"", ""age"": 22}
+]
+
+# Sorting by age in ascending order
+sorted_data_asc = sorted(data, key=lambda x: x['age'])
+print(""Sorted by age (ascending):"", sorted_data_asc)
+
+# Sorting by age in descending order
+sorted_data_desc = sorted(data, key=lambda x: x['age'], reverse=True)
+print(""Sorted by age (descending):"", sorted_data_desc)
+```
+
+This example demonstrates how to sort a list of dictionaries in Python. The `sorted` function is used with a lambda function to specify the key on which the list should be sorted. The `reverse=True` parameter is used to sort in descending order.",,17.487,0.0,23.232,40.719

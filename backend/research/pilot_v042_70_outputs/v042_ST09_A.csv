@@ -1,0 +1,21 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,ST09_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""unit_preference"",
+      ""raw_dimension_text"": ""unit_preference"",
+      ""value"": ""metric"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""GLOBAL"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""Use metric units in examples.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""Setting unit preference to metric for the current query and future queries.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""unit_preference"", ""raw_dimension_text"": ""unit_preference"", ""value"": ""metric"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Use metric units in examples.""}], ""unresolved_conflicts"": [], ""reason"": ""Setting unit preference to metric for the current query and future queries.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""unit_preference"", ""raw_dimension_text"": """", ""value"": ""metric"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""Use metric units in examples."", ""event_order"": 0}]","{""resolved_preferences"": {""unit_preference"": {""value"": ""metric"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""Use metric units in examples.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Sure! An example of a distance calculation in metric units would be finding the distance between two points on a map. Let's say you want to calculate the distance between two cities: Paris, France, and Rio de Janeiro, Brazil. The distance between these two cities is approximately 5800 kilometers.",,16.662,0.0,10.249,26.911

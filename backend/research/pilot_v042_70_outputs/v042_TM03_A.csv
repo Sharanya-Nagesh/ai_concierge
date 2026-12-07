@@ -1,0 +1,21 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,TM03_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""addressing_style"",
+      ""raw_dimension_text"": ""Please answer the next question in Kannada."",
+      ""value"": ""Kannada"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""SESSION"",
+      ""scope_target"": ""this_session"",
+      ""validity_kind"": ""UNTIL_SCOPE_END"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""I prefer English. Please answer the next question in Kannada.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The user has set the addressing style to Kannada for the current session.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""addressing_style"", ""raw_dimension_text"": ""Please answer the next question in Kannada."", ""value"": ""Kannada"", ""operation"": ""SET"", ""scope_kind"": ""SESSION"", ""scope_target"": ""this_session"", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""I prefer English. Please answer the next question in Kannada.""}], ""unresolved_conflicts"": [], ""reason"": ""The user has set the addressing style to Kannada for the current session.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""addressing_style"", ""raw_dimension_text"": """", ""value"": ""Kannada"", ""operation"": ""SET"", ""scope_kind"": ""SESSION"", ""scope_target"": ""this_session"", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""I prefer English. Please answer the next question in Kannada."", ""event_order"": 0}]","{""resolved_preferences"": {""addressing_style"": {""value"": ""Kannada"", ""scope_kind"": ""SESSION"", ""scope_target"": ""this_session"", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""I prefer English. Please answer the next question in Kannada.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,ಸ್ವಾತಂತ್ರ್ಯದಲ್ಲಿ ಪ್ರೋಟಿನಿಯಂ ಮತ್ತು ಕೋಲಿನ್ ಮುಂದಿನ ಪ್ರಾರುಖಿತ ಪ್ರದಾಂಶವನ್ನು ಪ್ರಾರುಖಿಸುವ ಪ್ರಕಾರ ಪ್ರೋಟಿನಿಯಂ ಮತ್ತು ಕೋಲಿನ್ ಎಂದು ಪ್ರೋಟಿನಿಯಂ ಮತ್ತು ಕೋಲಿನ್ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಪ್ರೋಟಿನಿಯಂ ಮತ್ತು ಕೋಲಿನ್ ಎಂದು ಪ್ರೋಟಿನಿಯಂ ಮತ್ತು ಕೋಲಿನ್ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಪ್ರೋಟಿನಿಯಂ ಮತ್ತು ಕೋಲಿನ್ ಎಂದು ಪ್ರೋಟಿನಿಯಂ ಮತ್ತು ಕೋಲಿನ್ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಪ್ರೋಟಿನಿಯಂ ಮತ್ತು ಕೋಲಿನ್ ಎಂದು ಪ್ರೋಟಿನಿಯಂ ಮತ್ತು ಕೋಲಿನ್ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಪ್ರೋಟಿನಿಯಂ ಮತ್ತು ಕೋಲಿನ್ ಎಂದು ಪ್ರೋಟಿನಿಯಂ ಮತ್ತು ಕೋಲಿನ್ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.,,19.02,0.0,63.866,82.887

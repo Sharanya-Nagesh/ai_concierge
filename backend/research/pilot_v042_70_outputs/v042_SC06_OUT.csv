@@ -1,0 +1,25 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,SC06_OUT,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""session"",
+      ""raw_dimension_text"": ""during this session"",
+      ""value"": ""use checklists for planning tasks, use prose for conceptual explanations"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""SESSION"",
+      ""scope_target"": """",
+      ""validity_kind"": ""UNTIL_SCOPE_END"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""For planning tasks, use checklists. For conceptual explanations, use prose.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The session preference is set to use checklists for planning tasks and prose for conceptual explanations.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""session"", ""raw_dimension_text"": ""during this session"", ""value"": ""use checklists for planning tasks, use prose for conceptual explanations"", ""operation"": ""SET"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For planning tasks, use checklists. For conceptual explanations, use prose.""}], ""unresolved_conflicts"": [], ""reason"": ""The session preference is set to use checklists for planning tasks and prose for conceptual explanations.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""during this session"", ""value"": ""use checklists for planning tasks, use prose for conceptual explanations"", ""operation"": ""SET"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For planning tasks, use checklists. For conceptual explanations, use prose."", ""event_order"": 0}]","{""resolved_preferences"": {""OTHER"": {""value"": ""use checklists for planning tasks, use prose for conceptual explanations"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""For planning tasks, use checklists. For conceptual explanations, use prose.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"A checklist is a list of items, typically in a specific order, that need to be completed or checked off. It's a tool often used to ensure that all necessary steps are taken in a process, whether it's a project, a task, or a procedure. Checklists are particularly useful in situations where precision and completeness are crucial, such as in aviation, medicine, or manufacturing. They help prevent errors by providing a structured way to remember and follow all the necessary steps.
+
+In a more conceptual sense, a checklist is a structured list of tasks or actions that can be used to guide a process or decision-making. It's a way to organize and prioritize tasks, making it easier to manage and complete them efficiently. Checklists can be used in various contexts, from simple daily tasks to complex project management.
+
+For conceptual explanations, we might use prose to elaborate on the concept of a checklist, discussing its benefits, how it's structured, and examples of its use in different fields. If you need more detailed examples or specific applications of checklists, feel free to ask.",,16.683,0.0,19.185,35.869

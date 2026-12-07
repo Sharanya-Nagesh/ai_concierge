@@ -1,0 +1,95 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,TM02_POST,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""scope_kind"",
+      ""raw_dimension_text"": ""this exercise"",
+      ""value"": ""Java"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""TASK"",
+      ""scope_target"": ""this_exercise"",
+      ""validity_kind"": ""UNTIL_SCOPE_END"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""For this exercise, use Java.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The preference for using Java for this exercise has been set and is in effect.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""scope_kind"", ""raw_dimension_text"": ""this exercise"", ""value"": ""Java"", ""operation"": ""SET"", ""scope_kind"": ""TASK"", ""scope_target"": ""this_exercise"", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For this exercise, use Java.""}], ""unresolved_conflicts"": [], ""reason"": ""The preference for using Java for this exercise has been set and is in effect.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""this exercise"", ""value"": ""Java"", ""operation"": ""SET"", ""scope_kind"": ""TASK"", ""scope_target"": ""this_exercise"", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For this exercise, use Java."", ""event_order"": 0}]","{""resolved_preferences"": {""OTHER"": {""value"": ""Java"", ""scope_kind"": ""TASK"", ""scope_target"": ""this_exercise"", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""For this exercise, use Java.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Given the preference to use Java for this exercise, I will demonstrate a simple queue implementation using Java. A queue follows the First-In-First-Out (FIFO) principle, meaning the first element added to the queue is the first one to be removed.
+
+Here's a basic implementation of a queue using an array in Java:
+
+```java
+public class Queue {
+    private int[] queueArray;
+    private int front;
+    private int rear;
+    private int size;
+    private static final int DEFAULT_CAPACITY = 10;
+
+    public Queue() {
+        this(DEFAULT_CAPACITY);
+    }
+
+    public Queue(int capacity) {
+        this.queueArray = new int[capacity];
+        this.front = -1;
+        this.rear = -1;
+        this.size = 0;
+    }
+
+    public void enqueue(int item) {
+        if (isFull()) {
+            throw new IllegalStateException(""Queue is full"");
+        }
+        if (isEmpty()) {
+            front = 0;
+        }
+        rear = (rear + 1) % queueArray.length;
+        queueArray[rear] = item;
+        size++;
+    }
+
+    public int dequeue() {
+        if (isEmpty()) {
+            throw new IllegalStateException(""Queue is empty"");
+        }
+        int item = queueArray[front];
+        front = (front + 1) % queueArray.length;
+        size--;
+        return item;
+    }
+
+    public boolean isEmpty() {
+        return size == 0;
+    }
+
+    public boolean isFull() {
+        return size == queueArray.length;
+    }
+
+    public int size() {
+        return size;
+    }
+}
+
+// Example usage
+public class Main {
+    public static void main(String[] args) {
+        Queue queue = new Queue(5);
+        queue.enqueue(1);
+        queue.enqueue(2);
+        queue.enqueue(3);
+        System.out.println(""Dequeued: "" + queue.dequeue()); // Dequeued: 1
+        System.out.println(""Dequeued: "" + queue.dequeue()); // Dequeued: 2
+        System.out.println(""Current size: "" + queue.size()); // Current size: 1
+    }
+}
+```
+
+This code defines a `Queue` class that uses an array to store elements. The `enqueue` method adds an item to the end of the queue, and the `dequeue` method removes and returns the front item of the queue. The `isEmpty` and `isFull` methods check if the queue is empty or full, respectively. The `size` method returns the number of items in the queue.
+
+Please note that this is a basic implementation and does not include thread safety or handling of edge cases. For more complex scenarios, you might want to consider using a `LinkedList` or implementing a thread-safe queue using `ConcurrentLinkedQueue` from the Java Collections Framework.",,16.268,0.0,49.304,65.573

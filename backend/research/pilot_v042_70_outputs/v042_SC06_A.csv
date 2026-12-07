@@ -1,0 +1,37 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,SC06_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""session"",
+      ""raw_dimension_text"": ""during this session"",
+      ""value"": ""use checklists for planning tasks, use prose for conceptual explanations"",
+      ""operation"": ""NO_CHANGE"",
+      ""scope_kind"": ""SESSION"",
+      ""scope_target"": """",
+      ""validity_kind"": ""UNKNOWN"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""UNKNOWN"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""For planning tasks, use checklists. For conceptual explanations, use prose.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The conversation history contains a session-level preference that does not specify a target scope, so it applies to the current session.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""session"", ""raw_dimension_text"": ""during this session"", ""value"": ""use checklists for planning tasks, use prose for conceptual explanations"", ""operation"": ""NO_CHANGE"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNKNOWN"", ""validity_condition"": """", ""temporal_status"": ""UNKNOWN"", ""applies_to_current_query"": true, ""evidence"": ""For planning tasks, use checklists. For conceptual explanations, use prose.""}], ""unresolved_conflicts"": [], ""reason"": ""The conversation history contains a session-level preference that does not specify a target scope, so it applies to the current session.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""during this session"", ""value"": ""use checklists for planning tasks, use prose for conceptual explanations"", ""operation"": ""NO_CHANGE"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNKNOWN"", ""validity_condition"": """", ""temporal_status"": ""UNKNOWN"", ""applies_to_current_query"": true, ""evidence"": ""For planning tasks, use checklists. For conceptual explanations, use prose."", ""event_order"": 0}]","{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Creating a weekly study plan involves organizing your time effectively to maximize your learning and productivity. Here’s a basic structure you can use as a starting point:
+
+1. **Identify Your Goals**: What do you want to achieve this week? Are you preparing for an exam, working on a project, or learning a new skill?
+
+2. **Break Down Your Goals**: Divide your main goal into smaller, manageable tasks. For example, if you're studying for an exam, break it down by subject or by the number of hours you can dedicate to studying each day.
+
+3. **Estimate Time Needed**: For each task, estimate how much time you think you'll need to complete it. This might be based on your past experience or by researching how long similar tasks take.
+
+4. **Set Priorities**: Not all tasks are equally important. Prioritize your tasks based on their urgency and importance. Decide which tasks you need to complete first and which can wait.
+
+5. **Create a Schedule**: Allocate specific times for each task. Use a planner or digital calendar to schedule your study sessions. Make sure to include breaks and time for other activities like eating, exercising, and socializing.
+
+6. **Review and Adjust**: At the end of each week, review what you’ve accomplished. Did you meet your goals? If not, adjust your schedule accordingly. It’s okay to be flexible and make changes as needed.
+
+7. **Stay Motivated**: Keep yourself motivated by setting small rewards for completing tasks or reaching milestones. Celebrate your successes, no matter how small they may be.
+
+Remember, the key to a successful study plan is consistency and flexibility. Adjust your plan as needed to accommodate any changes in your schedule or goals.",,17.46,0.0,29.025,46.485

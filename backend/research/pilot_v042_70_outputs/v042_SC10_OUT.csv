@@ -1,0 +1,6 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,SC10_OUT,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The current query does not contain any preference events related to deployment.""
+}","{""events"": [], ""unresolved_conflicts"": [], ""reason"": ""The current query does not contain any preference events related to deployment.""}",[],0,False,[],"{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false}",{},[],False,False,"Deployment in simple terms refers to the process of making software or applications ready for use. It involves the steps of preparing code, setting up servers, configuring databases, and ensuring everything is working correctly before making the application available to users. This process can be manual or automated, depending on the scale and complexity of the deployment.",,5.448,0.0,6.969,12.416

@@ -1,0 +1,31 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,UP08_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""CLEAR"",
+      ""raw_dimension_text"": ""today"",
+      ""value"": """",
+      ""operation"": ""CLEAR"",
+      ""scope_kind"": ""SESSION"",
+      ""scope_target"": """",
+      ""validity_kind"": ""UNTIL_SCOPE_END"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""User: I no longer need a strict word limit; explain fully.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The user's preference for a strict word limit has been cleared for the current session.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""CLEAR"", ""raw_dimension_text"": ""today"", ""value"": """", ""operation"": ""CLEAR"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: I no longer need a strict word limit; explain fully.""}], ""unresolved_conflicts"": [], ""reason"": ""The user's preference for a strict word limit has been cleared for the current session.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""today"", ""value"": """", ""operation"": ""CLEAR"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: I no longer need a strict word limit; explain fully."", ""event_order"": 0}]","{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Regularization is a technique used in machine learning to prevent overfitting, a scenario where a model learns the detail and noise in the training data to the extent that it negatively impacts the performance of the model on new data. This technique adds a penalty to the loss function, which is the error rate of the model on the training data, to discourage the model from learning overly complex patterns that do not generalize well to new data.
+
+There are two main types of regularization: L1 and L2 regularization. 
+
+1. L2 Regularization (also known as Ridge Regression): This method adds a penalty equivalent to the square of the magnitude of the coefficients to the loss function. The goal is to minimize the loss function, which includes the L2 penalty. This tends to shrink the coefficients towards zero, but unlike L1, it does not set them exactly to zero. As a result, L2 regularization can help in reducing the variance of the model, making it less sensitive to the noise in the training data.
+
+2. L1 Regularization (also known as Lasso Regression): This method adds a penalty equivalent to the absolute value of the magnitude of the coefficients to the loss function. The goal is to minimize the loss function, which includes the L1 penalty. This tends to shrink some coefficients to zero, effectively performing feature selection by setting some of the coefficients to zero. This can be useful when you want to simplify your model by removing less important features.
+
+In addition to L1 and L2, there are other forms of regularization such as Dropout, which is used in neural networks, and Early Stopping, which is a form of regularization applied to the training process of a model. 
+
+Regularization is a powerful tool in machine learning that helps in creating models that generalize better to unseen data, improving their performance and reliability.",,23.869,0.0,40.042,63.911

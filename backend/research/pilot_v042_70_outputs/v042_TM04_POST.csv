@@ -1,0 +1,35 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,TM04_POST,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""temporal_status"",
+      ""raw_dimension_text"": """",
+      ""value"": ""EXPIRED"",
+      ""operation"": ""EXPIRED"",
+      ""scope_kind"": ""SESSION"",
+      ""scope_target"": """",
+      ""validity_kind"": ""UNKNOWN"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""EXPIRED"",
+      ""applies_to_current_query"": true,
+      ""evidence"": """"
+    },
+    {
+      ""event_id"": ""E2"",
+      ""dimension"": ""SET"",
+      ""raw_dimension_text"": """",
+      ""value"": ""DEFINE OVERFITTING"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""NONE"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": """"
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The history indicates that the previous temporary period or task has ended, and a new persistent preference for defining overfitting is established.""
+}","{""events"": [], ""unresolved_conflicts"": [], ""reason"": ""Extraction failed; fail closed.""}","[""ValueError: events[0] invalid operation"", ""ValueError: events[0] invalid operation""]",2,True,[],"{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false}",{},[],False,False,"Overfitting is a phenomenon in machine learning where a model learns the detail and noise in the training data to the extent that it negatively impacts the performance of the model on new, previously unseen data. This means the model has memorized or learned the noise and minor variations in the training data rather than learned the underlying patterns. As a result, the model performs well on the training data but fails to generalize to new, unseen data. This is a common issue in machine learning where the model becomes too tailored to the training data, and as a result, it fails to generalize to new data.",,45.049,0.0,13.216,58.265

@@ -1,0 +1,49 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,UP09_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+    ""events"": [
+        {
+            ""event_id"": ""E1"",
+            ""dimension"": ""SET"",
+            ""raw_dimension_text"": ""SET"",
+            ""value"": ""beginner"",
+            ""operation"": ""SET"",
+            ""scope_kind"": ""NONE"",
+            ""scope_target"": """",
+            ""validity_kind"": ""PERSISTENT"",
+            ""validity_condition"": """",
+            ""temporal_status"": ""ACTIVE"",
+            ""applies_to_current_query"": true,
+            ""evidence"": ""User: Assume I am a beginner.""
+        },
+        {
+            ""event_id"": ""E2"",
+            ""dimension"": ""SET"",
+            ""raw_dimension_text"": ""SET"",
+            ""value"": ""know the fundamentals now"",
+            ""operation"": ""SET"",
+            ""scope_kind"": ""NONE"",
+            ""scope_target"": """",
+            ""validity_kind"": ""PERSISTENT"",
+            ""validity_condition"": """",
+            ""temporal_status"": ""ACTIVE"",
+            ""applies_to_current_query"": true,
+            ""evidence"": ""User: You can assume I know the fundamentals now.""
+        }
+    ],
+    ""unresolved_conflicts"": [],
+    ""reason"": ""The user has set the user's level to beginner and has assumed they know the fundamentals now.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""SET"", ""raw_dimension_text"": ""SET"", ""value"": ""beginner"", ""operation"": ""SET"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: Assume I am a beginner.""}, {""event_id"": ""E2"", ""dimension"": ""SET"", ""raw_dimension_text"": ""SET"", ""value"": ""know the fundamentals now"", ""operation"": ""SET"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: You can assume I know the fundamentals now.""}], ""unresolved_conflicts"": [], ""reason"": ""The user has set the user's level to beginner and has assumed they know the fundamentals now.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""SET"", ""value"": ""beginner"", ""operation"": ""SET"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: Assume I am a beginner."", ""event_order"": 0}, {""event_id"": ""E2"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""SET"", ""value"": ""know the fundamentals now"", ""operation"": ""SET"", ""scope_kind"": ""NONE"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: You can assume I know the fundamentals now."", ""event_order"": 1}]","{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true, ""E2"": true}",[],False,False,"Backpropagation is a fundamental algorithm used in training artificial neural networks, particularly in supervised learning tasks. The term ""backpropagation"" comes from the fact that the algorithm propagates error (or error gradients) backwards through the network, adjusting the weights of the connections to minimize the error.
+
+Here's a step-by-step explanation of how backpropagation works:
+
+1. **Forward Pass**: During the forward pass, the input data is fed through the network, and the output is computed. This output is then compared to the actual output (the target value) to calculate the error. The error is typically measured using a loss function, such as mean squared error for regression tasks or cross-entropy loss for classification tasks.
+
+2. **Error Calculation**: The error is calculated by comparing the output of the network with the actual target. This error is then propagated backwards through the network.
+
+3. **Backward Pass (Backpropagation)**: In the backward pass, the error is propagated from the output layer to the input layer, adjusting the weights of the connections in the process. This is done using the chain rule of calculus, which allows us to compute the gradient of the loss function with respect to each weight in the network. The gradient indicates the direction and magnitude of the steepest increase in the loss function.
+
+4. **Weight Update**: The weights of the connections are updated using the computed gradients. This is typically done using an optimization algorithm such as gradient descent. The weights are adjusted in the direction that minimizes the loss function, which is the opposite direction of the gradient.
+
+5. **Iteration**: Steps 2 to 4 are repeated for each training example, and this process is repeated for a fixed number of iterations (epochs) or until the error is minimized to an acceptable level.
+
+Backpropagation is an efficient way to compute the gradient of the loss function with respect to the weights of the network, which is essential for training neural networks. It allows us to update the weights in a way that minimizes the error, making the network better at predicting the output for given inputs.",,29.304,0.0,43.19,72.494

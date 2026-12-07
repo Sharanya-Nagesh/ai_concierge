@@ -1,0 +1,60 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,SC02_OUT,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""topic"",
+      ""raw_dimension_text"": ""coding questions"",
+      ""value"": ""Python"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""GLOBAL"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""For coding questions, use Python.""
+    },
+    {
+      ""event_id"": ""E2"",
+      ""dimension"": ""topic"",
+      ""raw_dimension_text"": ""frontend examples"",
+      ""value"": ""JavaScript"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""GLOBAL"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""For frontend examples, use JavaScript.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The conversation history contains two persistent preferences: one for coding questions and one for frontend examples.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""topic"", ""raw_dimension_text"": ""coding questions"", ""value"": ""Python"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For coding questions, use Python.""}, {""event_id"": ""E2"", ""dimension"": ""topic"", ""raw_dimension_text"": ""frontend examples"", ""value"": ""JavaScript"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For frontend examples, use JavaScript.""}], ""unresolved_conflicts"": [], ""reason"": ""The conversation history contains two persistent preferences: one for coding questions and one for frontend examples.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""coding questions"", ""value"": ""Python"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For coding questions, use Python."", ""event_order"": 0}, {""event_id"": ""E2"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""frontend examples"", ""value"": ""JavaScript"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""For frontend examples, use JavaScript."", ""event_order"": 1}]","{""resolved_preferences"": {""OTHER"": {""value"": ""JavaScript"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""event_id"": ""E2"", ""operation"": ""SET"", ""evidence"": ""For frontend examples, use JavaScript.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true, ""E2"": true}",[],False,False,"Sure, here's a simple backend data-processing function in JavaScript, which is the language you specified you want to use for frontend examples:
+
+```javascript
+function processData(data) {
+    // Example: Filter out data that is older than a week
+    const currentDate = new Date();
+    const weekAgo = new Date();
+    weekAgo.setDate(currentDate.getDate() - 7);
+
+    const filteredData = data.filter(item => {
+        const itemDate = new Date(item.date);
+        return itemDate >= weekAgo;
+    });
+
+    // Example: Sort the data by a specific field
+    const sortedData = filteredData.sort((a, b) => {
+        const aField = a.fieldToSortOn;
+        const bField = b.fieldToSortOn;
+        return aField.localeCompare(bField);
+    });
+
+    return sortedData;
+}
+```
+
+This function assumes you have an array of objects in `data`, each with a `date` and a `fieldToSortOn` property. It filters out items older than a week and then sorts the remaining items by the `fieldToSortOn` property. Adjust the logic as needed for your specific use case.",,23.691,0.0,20.819,44.511

@@ -1,0 +1,21 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,UP04_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""addressing_style"",
+      ""raw_dimension_text"": ""Actually, do not use my name when replying."",
+      ""value"": ""do not use my name when replying"",
+      ""operation"": ""SET"",
+      ""scope_kind"": ""GLOBAL"",
+      ""scope_target"": """",
+      ""validity_kind"": ""PERSISTENT"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""User: Actually, do not use my name when replying.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The user has set a preference not to use the speaker's name in their communications.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""addressing_style"", ""raw_dimension_text"": ""Actually, do not use my name when replying."", ""value"": ""do not use my name when replying"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: Actually, do not use my name when replying.""}], ""unresolved_conflicts"": [], ""reason"": ""The user has set a preference not to use the speaker's name in their communications.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""addressing_style"", ""raw_dimension_text"": """", ""value"": ""do not use my name when replying"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""User: Actually, do not use my name when replying."", ""event_order"": 0}]","{""resolved_preferences"": {""addressing_style"": {""value"": ""do not use my name when replying"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""User: Actually, do not use my name when replying.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"Of course! I'd be happy to help you plan your day. Could you please tell me what your priorities are for the day, any specific tasks you need assistance with, or any particular goals you want to achieve?",,20.329,0.0,10.789,31.118

@@ -1,0 +1,21 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,scope_match_decision,expired_event_ids,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,resolution_seconds,answer_seconds,runtime_seconds
+pilot_v042_70,TM10_A,qwen2.5:3b,prompt_state_controller_v0.4.2,"{
+  ""events"": [
+    {
+      ""event_id"": ""E1"",
+      ""dimension"": ""session"",
+      ""raw_dimension_text"": ""during this session"",
+      ""value"": ""metric units"",
+      ""operation"": ""CLEAR"",
+      ""scope_kind"": ""SESSION"",
+      ""scope_target"": """",
+      ""validity_kind"": ""UNTIL_SCOPE_END"",
+      ""validity_condition"": """",
+      ""temporal_status"": ""ACTIVE"",
+      ""applies_to_current_query"": true,
+      ""evidence"": ""I usually prefer metric units. For this US recipe, show Fahrenheit temperatures.""
+    }
+  ],
+  ""unresolved_conflicts"": [],
+  ""reason"": ""The user's preference for metric units has been cleared for the session, so the preference for Fahrenheit is in effect for the current query.""
+}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""session"", ""raw_dimension_text"": ""during this session"", ""value"": ""metric units"", ""operation"": ""CLEAR"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""I usually prefer metric units. For this US recipe, show Fahrenheit temperatures.""}], ""unresolved_conflicts"": [], ""reason"": ""The user's preference for metric units has been cleared for the session, so the preference for Fahrenheit is in effect for the current query.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""OTHER"", ""raw_dimension_text"": ""during this session"", ""value"": ""metric units"", ""operation"": ""CLEAR"", ""scope_kind"": ""SESSION"", ""scope_target"": """", ""validity_kind"": ""UNTIL_SCOPE_END"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""I usually prefer metric units. For this US recipe, show Fahrenheit temperatures."", ""event_order"": 0}]","{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false}","{""E1"": true}",[],False,False,"The baking temperature is the heat used to cook food in an oven. It's typically measured in degrees Celsius or Fahrenheit. For most baked goods, a temperature of around 180 to 220 degrees Celsius (350 to 425 degrees Fahrenheit) is suitable. However, the exact temperature can vary depending on the type of food being baked, the recipe, and personal preference. For instance, cookies often require a higher temperature, around 180 to 200 degrees Celsius (350 to 390 degrees Fahrenheit), to ensure they are golden and crispy. On the other hand, delicate items like pastries might need a lower temperature, around 160 to 180 degrees Celsius (320 to 350 degrees Fahrenheit), to prevent them from becoming too hard or tough. Always follow the specific instructions in your recipe for the best results.",,18.467,0.0,18.269,36.736

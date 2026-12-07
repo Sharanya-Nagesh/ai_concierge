@@ -1,0 +1,10 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,answer_seconds,runtime_seconds
+pilot_v043_30,CF04_A,qwen2.5:3b,prompt_state_controller_v0.4.3,"{""events"": [], ""reason"": ""No relevant preference events found in the conversation history.""}","{""events"": [], ""reason"": ""No relevant preference events found in the conversation history.""}",[],0,False,[],"{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false, ""resolution_diagnostics"": []}",False,False,"TCP, or Transmission Control Protocol, is a key component of the Internet's communication system. It's part of the TCP/IP suite, which is used for transmitting data over the internet. TCP is designed to provide reliable, ordered, and error-checked delivery of messages. It ensures that data is sent and received correctly, even in the face of network failures or congestion.
+
+Here's how it works: When a client sends a message to a server, TCP breaks the message into smaller chunks called segments. Each segment is then sent over the network. TCP uses a sequence number for each segment to ensure that the message is delivered in the correct order. It also includes a checksum to verify the integrity of the data.
+
+TCP also manages the flow of data, ensuring that the server doesn't receive more data than it can handle at any given time. This is done through the use of a sliding window protocol, which allows the sender to send more data before receiving an acknowledgment from the receiver.
+
+In addition to reliability, TCP also provides flow control and congestion control. Flow control helps manage the rate at which data is sent, preventing the sender from overwhelming the receiver. Congestion control helps manage network traffic, preventing the network from becoming congested and slowing down data delivery.
+
+Overall, TCP is crucial for ensuring that data sent over the internet is delivered correctly and efficiently.",,4.821,24.66,29.481

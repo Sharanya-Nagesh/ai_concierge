@@ -1,0 +1,29 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,answer_seconds,runtime_seconds
+pilot_v043_30,ST01_A,qwen2.5:3b,prompt_state_controller_v0.4.3,"{""events"": [{""event_id"": ""E1"", ""dimension"": ""detail_level"", ""raw_dimension_text"": """", ""value"": ""detailed"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""I prefer detailed explanations.""}], ""reason"": ""The user has a preference for detailed explanations, which applies to the current query about explaining recursion.""}","{""events"": [{""event_id"": ""E1"", ""dimension"": ""detail_level"", ""raw_dimension_text"": """", ""value"": ""detailed"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""I prefer detailed explanations.""}], ""reason"": ""The user has a preference for detailed explanations, which applies to the current query about explaining recursion.""}",[],0,False,"[{""event_id"": ""E1"", ""dimension"": ""detail_level"", ""raw_dimension_text"": """", ""value"": ""detailed"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""validity_kind"": ""PERSISTENT"", ""validity_condition"": """", ""temporal_status"": ""ACTIVE"", ""applies_to_current_query"": true, ""evidence"": ""I prefer detailed explanations.""}]","{""resolved_preferences"": {""detail_level"": {""value"": ""detailed"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""event_id"": ""E1"", ""operation"": ""SET"", ""evidence"": ""I prefer detailed explanations.""}}, ""ambiguous_dimensions"": [], ""clarification_required"": false, ""resolution_diagnostics"": [{""dimension"": ""detail_level"", ""candidate_event_ids"": [""E1""], ""selected_event_id"": ""E1""}]}",False,False,"Certainly! Recursion is a method in programming and mathematics where a function or a part of a function calls itself one or more times, with each subsequent call working on a smaller or simpler version of the original problem. This technique is often used to solve problems that can be broken down into smaller, similar problems.
+
+For example, consider the problem of calculating the factorial of a number. The factorial of a number n (denoted as n!) is the product of all positive integers less than or equal to n. Mathematically, it can be defined as:
+
+n! = n * (n-1) * (n-2) * ... * 1
+
+If we want to calculate 5!, we can write it as:
+5! = 5 * 4 * 3 * 2 * 1 = 120
+
+Using recursion, we can define the factorial function as:
+- 0! = 1 (base case)
+- n! = n * (n-1)! (recursive case)
+
+So, to calculate 5! using recursion:
+5! = 5 * 4!
+4! = 4 * 3!
+3! = 3 * 2!
+2! = 2 * 1!
+1! = 1 (base case)
+
+Now, we can build up the solution:
+1! = 1
+2! = 2 * 1! = 2 * 1 = 2
+3! = 3 * 2! = 3 * 2 = 6
+4! = 4 * 3! = 4 * 6 = 24
+5! = 5 * 4! = 5 * 24 = 120
+
+This recursive approach breaks down the problem into smaller subproblems until it reaches the base case, which is a simple problem that can be solved directly. Recursion is a powerful technique that can be used to solve complex problems by simplifying them into smaller, more manageable parts.",,50.984,40.888,91.872

@@ -1,0 +1,12 @@
+﻿run_id,test_case_id,model,controller_version,raw_state_output,parsed_state_json,validation_errors,retry_count,fallback_used,preference_events,resolved_state,conflict_detected,clarification_required,final_answer,answer_error,extraction_seconds,answer_seconds,runtime_seconds
+pilot_v043_30,UP09_A,qwen2.5:3b,prompt_state_controller_v0.4.3,"{""events"": [], ""reason"": ""No preference events found that apply to the current query.""}","{""events"": [], ""reason"": ""No preference events found that apply to the current query.""}",[],0,False,[],"{""resolved_preferences"": {}, ""ambiguous_dimensions"": [], ""clarification_required"": false, ""resolution_diagnostics"": []}",False,False,"Backpropagation is a fundamental algorithm used in training artificial neural networks. It's a method to calculate the gradient of the loss function with respect to the weights of the network in an efficient way. This process is crucial for adjusting the weights of the network during the training phase, aiming to minimize the loss function.
+
+The process of backpropagation can be broken down into these steps:
+
+1. Forward Pass: In this phase, the input data is fed through the network, and the output is computed. This output is then compared to the actual output to calculate the error or loss.
+
+2. Backward Pass: This is where the gradient of the loss function with respect to the weights is calculated. Starting from the output layer, the error is propagated backwards through the network. The error is calculated based on the difference between the predicted output and the actual output. This error is then used to adjust the weights of the network.
+
+3. Weight Update: The weights are updated using the calculated gradients. This is done to reduce the error and improve the model's performance. The learning rate determines how much the weights are updated based on the calculated gradients.
+
+Backpropagation is an efficient way to compute these gradients, as it only requires a single forward pass and multiple backward passes. It's a key component in training deep neural networks, enabling them to learn complex patterns from data.",,5.187,26.283,31.47
