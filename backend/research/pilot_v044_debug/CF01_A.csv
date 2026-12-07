@@ -1,0 +1,27 @@
+﻿run_id,test_case_id,model,controller_version,raw_extraction,preference_events,resolved_state,validation_errors,retry_count,fallback_used,clarification_required,final_answer,answer_error,extraction_seconds,answer_seconds,runtime_seconds
+pilot_v044_CF01_debug,CF01_A,qwen2.5:3b,prompt_state_controller_v0.4.4,"{""candidates"": [{""candidate_id"": ""C1"", ""raw_dimension"": ""detail_level"", ""value"": ""detailed"", ""proposed_operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""temporal_status"": ""ACTIVE"", ""evidence"": ""Later: I prefer detailed answers.""}]}","[{""event_id"": ""C1"", ""dimension"": ""detail_level"", ""value"": ""detailed"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""temporal_status"": ""ACTIVE"", ""evidence"": ""Later: I prefer detailed answers."", ""event_order"": 0}]","{""resolved_preferences"": {""detail_level"": {""value"": ""detailed"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""event_id"": ""C1"", ""evidence"": ""Later: I prefer detailed answers.""}}, ""conflicts"": [], ""clarification_required"": false, ""resolution_trace"": [{""dimension"": ""detail_level"", ""candidate_event_ids"": [""C1""], ""selected_event_id"": ""C1""}]}",[],0,False,False,"Normalization is a crucial step in data preprocessing, particularly in fields like machine learning and data science. It involves transforming raw data into a standardized format, which can help improve the performance of algorithms and make the data more interpretable. There are several types of normalization techniques, each serving a specific purpose.
+
+1. **Min-Max Normalization**: This method scales the data to a fixed range, typically between 0 and 1. The formula for min-max normalization is:
+   \[
+   X_{\text{normalized}} = \frac{X - X_{\text{min}}}{X_{\text{max}} - X_{\text{min}}}
+   \]
+   where \(X\) is the original value, \(X_{\text{min}}\) is the minimum value in the dataset, and \(X_{\text{max}}\) is the maximum value.
+
+2. **Z-Score Normalization (Standardization)**: This technique scales the data to have a mean of 0 and a standard deviation of 1. The formula is:
+   \[
+   X_{\text{normalized}} = \frac{X - \mu}{\sigma}
+   \]
+   where \(\mu\) is the mean of the dataset and \(\sigma\) is the standard deviation.
+
+3. **Decimal Scaling**: This method scales the data by a factor that moves the minimum value to 0 and then scales the rest of the data. The scaling factor is the difference between the maximum and minimum values. The formula is:
+   \[
+   X_{\text{normalized}} = \frac{X - X_{\text{min}}}{X_{\text{max}} - X_{\text{min}}}
+   \]
+   where \(X_{\text{min}}\) and \(X_{\text{max}}\) are the minimum and maximum values of the dataset, respectively.
+
+4. **Log Normalization**: This method is used when the data is skewed and has a long tail. It involves taking the logarithm of the data. The formula is:
+   \[
+   X_{\text{normalized}} = \log(X)
+   \]
+
+Normalization is important because it can help reduce the impact of outliers and make the data more consistent. It also helps in speeding up the training process of machine learning models by ensuring that all features contribute equally to the model's performance.",,7.801,37.809,45.61

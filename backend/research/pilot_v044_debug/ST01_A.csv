@@ -1,0 +1,30 @@
+﻿run_id,test_case_id,model,controller_version,raw_extraction,preference_events,resolved_state,validation_errors,retry_count,fallback_used,clarification_required,final_answer,answer_error,extraction_seconds,answer_seconds,runtime_seconds
+pilot_v044_ST01_debug,ST01_A,qwen2.5:3b,prompt_state_controller_v0.4.4,"{""candidates"": [{""candidate_id"": ""C1"", ""raw_dimension"": ""detail_level"", ""value"": ""detailed"", ""proposed_operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""temporal_status"": ""ACTIVE"", ""evidence"": ""I prefer detailed explanations.""}]}","[{""event_id"": ""C1"", ""dimension"": ""detail_level"", ""value"": ""detailed"", ""operation"": ""SET"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""temporal_status"": ""ACTIVE"", ""evidence"": ""I prefer detailed explanations."", ""event_order"": 0}]","{""resolved_preferences"": {""detail_level"": {""value"": ""detailed"", ""scope_kind"": ""GLOBAL"", ""scope_target"": """", ""event_id"": ""C1"", ""evidence"": ""I prefer detailed explanations.""}}, ""conflicts"": [], ""clarification_required"": false, ""resolution_trace"": [{""dimension"": ""detail_level"", ""candidate_event_ids"": [""C1""], ""selected_event_id"": ""C1""}]}",[],0,False,False,"Certainly! Recursion is a fundamental concept in mathematics and computer science where a function or a process is defined in terms of itself. It's a powerful technique that allows us to solve problems by breaking them down into smaller and smaller sub-problems until we reach a point where the problem is simple enough to be solved directly.
+
+Let's delve into how recursion works. At its core, a recursive function or process consists of two main parts: a base case and a recursive case.
+
+1. **Base Case**: This is the simplest scenario where the problem can be solved directly without further recursion. It acts as the stopping condition for the recursion. Without a base case, the function would continue to call itself indefinitely, leading to a stack overflow error in programming contexts.
+
+2. **Recursive Case**: This is where the function calls itself with a modified version of the original problem. The problem is broken down into smaller sub-problems, and the function continues to call itself with these sub-problems until it reaches the base case.
+
+A classic example of recursion is the calculation of the factorial of a number. The factorial of a non-negative integer n, denoted by n!, is the product of all positive integers less than or equal to n. Mathematically, it's defined as:
+
+n! = n * (n-1) * (n-2) * ... * 1
+
+For instance, 5! = 5 * 4 * 3 * 2 * 1 = 120.
+
+In programming, we can implement this recursively as follows in Python:
+
+```python
+def factorial(n):
+    if n == 0:  # Base case
+        return 1
+    else:
+        return n * factorial(n - 1)  # Recursive case
+```
+
+In this example, the function `factorial` calls itself with `n-1` until `n` reaches 0, at which point it returns 1. The function then unwinds, multiplying the numbers together as it goes back up the call stack.
+
+Recursion is not only useful for mathematical problems but also for solving problems in various domains such as searching (like binary search), sorting algorithms (like merge sort), and even in creating complex data structures like trees and graphs.
+
+Understanding recursion is crucial because it helps in developing a deeper understanding of problem-solving techniques and can lead to more elegant and efficient solutions. However, it's important to use recursion judiciously, as it can sometimes be less efficient than iterative solutions, especially for large inputs, due to the overhead of function calls and the risk of stack overflow.",,17.741,42.72,60.461
