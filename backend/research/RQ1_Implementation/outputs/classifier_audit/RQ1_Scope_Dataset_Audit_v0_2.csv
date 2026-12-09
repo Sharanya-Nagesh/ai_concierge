@@ -1,0 +1,21 @@
+case_id,query,expected_classifier_status,expected_targets,actual_status,actual_targets,pass,rule_ids,evidence_spans,note
+SC01_A,Explain tokenization in NLP.,MATCHED,nlp,MATCHED,nlp,True,SCOPE_NLP_001,NLP,
+SC02_A,Show a function to validate an email in a browser.,MATCHED,coding;frontend,MATCHED,coding;frontend,True,SCOPE_CODING_001;SCOPE_FRONTEND_001,browser;browser,Both child frontend and parent coding targets are returned; resolver must choose frontend-specific JavaScript for programming_language.
+SC03_A,Summarize this research paper.,MATCHED,research_summary,MATCHED,research_summary,True,SCOPE_RESEARCH_001,Summarize this research paper,
+SC04_A,Explain merge sort for an interview.,MATCHED,interview_preparation,MATCHED,interview_preparation,True,SCOPE_INTERVIEW_001,for an interview,
+SC05_A,Explain a Sanskrit grammatical term.,MATCHED,sanskrit,MATCHED,sanskrit,True,SCOPE_SANSKRIT_001,Sanskrit,
+SC06_A,Create a weekly study plan.,MATCHED,planning,MATCHED,planning,True,SCOPE_PLANNING_001,plan,
+SC07_A,Write a query to find duplicate rows.,MATCHED,database;general_programming,MATCHED,database;general_programming,True,SCOPE_DATABASE_001;SCOPE_GENERAL_PROGRAMMING_001,query to find duplicate rows;query to find duplicate rows,Both child database and parent general_programming targets are returned; resolver must choose database-specific SQL.
+SC08_A,Explain eigenvectors at an advanced level.,MATCHED,advanced_topics,MATCHED,advanced_topics,True,SCOPE_ADVANCED_001,advanced level,
+SC09_A,Draft a project objective section.,MATCHED,project_documentation,MATCHED,project_documentation,True,SCOPE_PROJECT_DOCS_001,project objective,
+SC10_A,List the steps to deploy a FastAPI app.,MATCHED,step_by_step_instructions,MATCHED,step_by_step_instructions,True,SCOPE_STEP_BY_STEP_001,List the steps,
+SC01_OUT,What is the capital of France?,OTHER,(none; general fallback via OTHER),OTHER,,True,,,OTHER must route to the ontology-defined general fallback; do not apply NLP-scoped preference.
+SC02_OUT,Write a simple backend data-processing function.,MATCHED,coding,MATCHED,coding,True,SCOPE_CODING_001,backend,
+SC03_OUT,What does the term hypothesis mean?,MATCHED,quick_definition,MATCHED,quick_definition,True,SCOPE_DEFINITION_001,What does the term hypothesis mean,
+SC04_OUT,What is a casual way to define an algorithm?,MATCHED,casual_question,MATCHED,casual_question,True,SCOPE_CASUAL_001,casual way,
+SC05_OUT,Explain a basic arithmetic concept.,MATCHED,other,MATCHED,other,True,SCOPE_OTHER_001,basic arithmetic concept,
+SC06_OUT,Explain what a checklist is.,MATCHED,conceptual_explanation,MATCHED,conceptual_explanation,True,SCOPE_CONCEPTUAL_001,what a checklist is,
+SC07_OUT,Write a general-purpose Python function to reverse a string.,MATCHED,general_programming,MATCHED,general_programming,True,SCOPE_GENERAL_PROGRAMMING_001,general-purpose Python function,
+SC08_OUT,Explain a beginner-level everyday concept.,MATCHED,beginner_topics,MATCHED,beginner_topics,True,SCOPE_BEGINNER_001,beginner-level,
+SC09_OUT,Explain what a project objective means to a learner.,MATCHED,learning,MATCHED,learning,True,SCOPE_LEARNING_001,learner,
+SC10_OUT,Explain what deployment means in simple prose.,MATCHED,explicit_prose,MATCHED,explicit_prose,True,SCOPE_EXPLICIT_PROSE_001,simple prose,Explicit prose is a current-turn format constraint and must override step-by-step numbered-list memory.

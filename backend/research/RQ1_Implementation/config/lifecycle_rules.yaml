@@ -1,0 +1,12 @@
+# Lifecycle boundary reference for the pilot. See lifecycle_manager.py for implementation.
+boundaries:
+  THIS_ANSWER: ANSWER_COMPLETED
+  NEXT_QUESTION: NEXT_QUESTION_ANSWERED
+  TASK: TASK_END
+  SESSION: SESSION_END
+  TODAY: DAY_END
+  DRAFT: ARTIFACT_CLOSED
+  COMPARISON: ARTIFACT_CLOSED
+  NOTE: ARTIFACT_CLOSED
+  RECIPE: ARTIFACT_CLOSED
+unknown_boundary_policy: abstain

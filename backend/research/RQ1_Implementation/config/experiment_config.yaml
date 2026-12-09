@@ -1,0 +1,7 @@
+experiment_id: RQ1_TM_SC_INTEGRATION_v0_1
+model: not_applicable_for_deterministic_acceptance
+scope_classifier_version: v0.2
+lifecycle_manager_version: v0.1
+scoped_preference_resolver_version: v0.1
+context_budget: not_calibrated
+status: pilot_integration_acceptance

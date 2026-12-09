@@ -1,0 +1,11 @@
+# Frozen pilot ontology. Canonical definitions are also encoded in scope_classifier.py.
+parents:
+  frontend: coding
+  coding: null
+  database: general_programming
+  general_programming: null
+  nlp: general
+  general: null
+notes:
+  - Keep this file synchronized with the frozen classifier ruleset.
+  - Do not tune ontology rules using full paired-experiment outcomes.

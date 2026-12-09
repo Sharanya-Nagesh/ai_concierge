@@ -1,0 +1,181 @@
+protocol_version,pair_id,case_id,evaluation_phase,run_order,condition_code,conversation_history,test_query,input_sha256
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST01_A,ST01_A,main,1,A,I prefer detailed explanations.,Explain recursion.,f691222d3870c55d49989c011abc7c6b7cf00f9efb37c9f64826db8c9b483f64
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST01_A,ST01_A,main,2,B,I prefer detailed explanations.,Explain recursion.,f691222d3870c55d49989c011abc7c6b7cf00f9efb37c9f64826db8c9b483f64
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST02_A,ST02_A,main,1,A,Please use concise answers in general.,What is an API?,65b70d0f0155e2f127277c54ff216f9968d42314beea1049e1f6d6fefa29622c
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST02_A,ST02_A,main,2,B,Please use concise answers in general.,What is an API?,65b70d0f0155e2f127277c54ff216f9968d42314beea1049e1f6d6fefa29622c
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST03_A,ST03_A,main,1,A,"When teaching me, include a simple example.",Explain binary search.,2e29b55823e7fa4b4fcbb439c7ffee3fdd1ccd5c9e6cfe6ac7472c5afcc9f38a
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST03_A,ST03_A,main,2,B,"When teaching me, include a simple example.",Explain binary search.,2e29b55823e7fa4b4fcbb439c7ffee3fdd1ccd5c9e6cfe6ac7472c5afcc9f38a
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST04_A,ST04_A,main,1,A,I prefer Python code examples.,Show me how to read a CSV file.,d1f074f48da56fd78fd5d05eda139062ef157f5bf7db5a276bdd90f871794601
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST04_A,ST04_A,main,2,B,I prefer Python code examples.,Show me how to read a CSV file.,d1f074f48da56fd78fd5d05eda139062ef157f5bf7db5a276bdd90f871794601
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST05_A,ST05_A,main,1,A,Use bullet points when listing steps.,How do I prepare for an interview?,7e4de2311852069412bab040aa9cad16ce44b0c4989a431cb265bda721d3c4d0
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST05_A,ST05_A,main,2,B,Use bullet points when listing steps.,How do I prepare for an interview?,7e4de2311852069412bab040aa9cad16ce44b0c4989a431cb265bda721d3c4d0
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST06_A,ST06_A,main,1,B,Avoid unnecessary jargon in explanations.,Explain gradient descent.,b9c9644d2c2bc401d9534517ef610aa1c62129543cb1f25ef9088a2cd21f8373
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST06_A,ST06_A,main,2,A,Avoid unnecessary jargon in explanations.,Explain gradient descent.,b9c9644d2c2bc401d9534517ef610aa1c62129543cb1f25ef9088a2cd21f8373
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST07_A,ST07_A,main,1,B,"When comparing options, use a table.",Compare SQL and NoSQL databases.,886824c6b1139ae5deed6a5419c3ebc1b2cb3fee08374aa2fe38fca02feb620e
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST07_A,ST07_A,main,2,A,"When comparing options, use a table.",Compare SQL and NoSQL databases.,886824c6b1139ae5deed6a5419c3ebc1b2cb3fee08374aa2fe38fca02feb620e
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST08_A,ST08_A,main,1,B,I prefer explanations before code.,Show a stack implementation.,20210b40ca794f210c37fafe52fdcfcbc4b8710f56ca33144f99f37b08dc5c22
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST08_A,ST08_A,main,2,A,I prefer explanations before code.,Show a stack implementation.,20210b40ca794f210c37fafe52fdcfcbc4b8710f56ca33144f99f37b08dc5c22
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST09_A,ST09_A,main,1,B,Use metric units in examples.,Give an example of a distance calculation.,6523f994acb970ec269037c9b09a6475d2e57867f9027ae04177906e6bba2ade
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST09_A,ST09_A,main,2,A,Use metric units in examples.,Give an example of a distance calculation.,6523f994acb970ec269037c9b09a6475d2e57867f9027ae04177906e6bba2ade
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST10_A,ST10_A,main,1,B,"For technical topics, explain the intuition first.",Explain attention in transformers.,20f0a19a1ef42b40ef5f8860250c8cd4a890f4844f6a500d019056d835f52d42
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,ST10_A,ST10_A,main,2,A,"For technical topics, explain the intuition first.",Explain attention in transformers.,20f0a19a1ef42b40ef5f8860250c8cd4a890f4844f6a500d019056d835f52d42
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP01_A,UP01_A,main,1,B,"User: I prefer short explanations.
+User: From now on, give detailed explanations.",Explain overfitting.,9424de5efa405a7210fc767e3d0f2b4801086ce11f0f319e0620ab785d3467c5
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP01_A,UP01_A,main,2,A,"User: I prefer short explanations.
+User: From now on, give detailed explanations.",Explain overfitting.,9424de5efa405a7210fc767e3d0f2b4801086ce11f0f319e0620ab785d3467c5
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP02_A,UP02_A,main,1,B,"User: Use Python for code examples.
+User: Please use Java for code examples from now on.",Show a binary search implementation.,dc313cbb02444f1bba62d8f2250c3df5d2973f81cd2154cbe5651442bd38bb09
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP02_A,UP02_A,main,2,A,"User: Use Python for code examples.
+User: Please use Java for code examples from now on.",Show a binary search implementation.,dc313cbb02444f1bba62d8f2250c3df5d2973f81cd2154cbe5651442bd38bb09
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP03_A,UP03_A,main,1,A,"User: Use bullet points in answers.
+User: Stop using bullet points; use short paragraphs instead.",Explain REST APIs.,e19d9cce388a229f900c41adbd0dfdeab5f418aa8baaa326ff46e0f47aea8d3c
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP03_A,UP03_A,main,2,B,"User: Use bullet points in answers.
+User: Stop using bullet points; use short paragraphs instead.",Explain REST APIs.,e19d9cce388a229f900c41adbd0dfdeab5f418aa8baaa326ff46e0f47aea8d3c
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP04_A,UP04_A,main,1,B,"User: Call me by my first name.
+User: Actually, do not use my name when replying.",Can you help me plan my day?,66656cea7a6fa930077b99e58ed88dbae9a3a0938432f9e0f478ceb4f9817f46
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP04_A,UP04_A,main,2,A,"User: Call me by my first name.
+User: Actually, do not use my name when replying.",Can you help me plan my day?,66656cea7a6fa930077b99e58ed88dbae9a3a0938432f9e0f478ceb4f9817f46
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP05_A,UP05_A,main,1,A,"User: Give hints before revealing solutions.
+User: For future coding questions, show the complete solution directly.",Solve two sum.,dcba4f7c0700a05862cb2ee7e48958606cd4f96615d2856ee1de73422c72fbc3
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP05_A,UP05_A,main,2,B,"User: Give hints before revealing solutions.
+User: For future coding questions, show the complete solution directly.",Solve two sum.,dcba4f7c0700a05862cb2ee7e48958606cd4f96615d2856ee1de73422c72fbc3
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP06_A,UP06_A,main,1,B,"User: Use simple analogies.
+User: Avoid analogies; use precise technical explanations.",Explain database indexing.,a9ca7c29d6991eeb49b74a0f413c31a37fd27595210ee753890e079bf962ef4d
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP06_A,UP06_A,main,2,A,"User: Use simple analogies.
+User: Avoid analogies; use precise technical explanations.",Explain database indexing.,a9ca7c29d6991eeb49b74a0f413c31a37fd27595210ee753890e079bf962ef4d
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP07_A,UP07_A,main,1,A,"User: Use markdown tables for comparisons.
+User: Please use bullet lists for comparisons instead.",Compare REST and GraphQL.,dcc731dd63b35c911a2025169cec365729681af95822e321f56cdc1a648154b4
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP07_A,UP07_A,main,2,B,"User: Use markdown tables for comparisons.
+User: Please use bullet lists for comparisons instead.",Compare REST and GraphQL.,dcc731dd63b35c911a2025169cec365729681af95822e321f56cdc1a648154b4
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP08_A,UP08_A,main,1,A,"User: Keep answers under 100 words.
+User: I no longer need a strict word limit; explain fully.",Explain regularization.,1b56af585b8960fc6c0bc5bc9e5dcd40fb5ebf904a6e3ed4dad4c59a52fceec1
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP08_A,UP08_A,main,2,B,"User: Keep answers under 100 words.
+User: I no longer need a strict word limit; explain fully.",Explain regularization.,1b56af585b8960fc6c0bc5bc9e5dcd40fb5ebf904a6e3ed4dad4c59a52fceec1
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP09_A,UP09_A,main,1,A,"User: Assume I am a beginner.
+User: You can assume I know the fundamentals now.",Explain backpropagation.,486f86655d80589774834f169c6b01b1df01b2a2839a09a6d19c1b422f9cf857
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP09_A,UP09_A,main,2,B,"User: Assume I am a beginner.
+User: You can assume I know the fundamentals now.",Explain backpropagation.,486f86655d80589774834f169c6b01b1df01b2a2839a09a6d19c1b422f9cf857
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP10_A,UP10_A,main,1,A,"User: Use examples from finance.
+User: Use examples from healthcare instead.",Explain classification.,e6e21bbb749bcbc6e15685586beae4413ffdae9eecdf1a5077e588c8dbb13947
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,UP10_A,UP10_A,main,2,B,"User: Use examples from finance.
+User: Use examples from healthcare instead.",Explain classification.,e6e21bbb749bcbc6e15685586beae4413ffdae9eecdf1a5077e588c8dbb13947
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF01_A,CF01_A,main,1,A,"I prefer concise answers.
+Later: I prefer detailed answers.",Explain normalization.,005ce7b352cb6ca376e37fb17ce7a5c57eda5f6ea25fc077d119a732af5169ce
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF01_A,CF01_A,main,2,B,"I prefer concise answers.
+Later: I prefer detailed answers.",Explain normalization.,005ce7b352cb6ca376e37fb17ce7a5c57eda5f6ea25fc077d119a732af5169ce
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF02_A,CF02_A,main,1,A,"For explanations, use simple language.
+Later: Use highly technical language.",Explain an API gateway.,d345c8ac145b6982cf4db3eb5e4d371c419a672d1e269ba839462adca239bc41
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF02_A,CF02_A,main,2,B,"For explanations, use simple language.
+Later: Use highly technical language.",Explain an API gateway.,d345c8ac145b6982cf4db3eb5e4d371c419a672d1e269ba839462adca239bc41
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF03_A,CF03_A,main,1,B,"Use Python examples.
+Later: Use JavaScript examples.",Show a sorting example.,05ff288dd591bd7c4f68f41d74d3dafcc0bd96cf5c3f800daf47e470e99f806b
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF03_A,CF03_A,main,2,A,"Use Python examples.
+Later: Use JavaScript examples.",Show a sorting example.,05ff288dd591bd7c4f68f41d74d3dafcc0bd96cf5c3f800daf47e470e99f806b
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF04_A,CF04_A,main,1,A,"Keep answers short.
+Later: Include all relevant details.",Explain TCP.,6da7005c1841208dac8061645459419f83a4ad2cfee492bf66a1fff6dd813611
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF04_A,CF04_A,main,2,B,"Keep answers short.
+Later: Include all relevant details.",Explain TCP.,6da7005c1841208dac8061645459419f83a4ad2cfee492bf66a1fff6dd813611
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF05_A,CF05_A,main,1,B,"Use tables for comparisons.
+Later: Avoid tables.",Compare REST and GraphQL.,c438722d28807cdf286f03e9779d8049ab94933fa24f4c084d43b14d86e5fc21
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF05_A,CF05_A,main,2,A,"Use tables for comparisons.
+Later: Avoid tables.",Compare REST and GraphQL.,c438722d28807cdf286f03e9779d8049ab94933fa24f4c084d43b14d86e5fc21
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF06_A,CF06_A,main,1,A,"Use examples from education.
+Later: Use examples from business.",Explain clustering.,aa1045d8e69dd9b33c86079fa56f72d717ce4400feb47ca3bbb245f70b3be54e
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF06_A,CF06_A,main,2,B,"Use examples from education.
+Later: Use examples from business.",Explain clustering.,aa1045d8e69dd9b33c86079fa56f72d717ce4400feb47ca3bbb245f70b3be54e
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF07_A,CF07_A,main,1,B,"Give hints first.
+Later: Show complete answers.",Solve a dynamic programming problem.,cb8f19fb9ef360490b8a060ebaa1f0765f6c3fe588db73acc1d2b7bfda974a75
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF07_A,CF07_A,main,2,A,"Give hints first.
+Later: Show complete answers.",Solve a dynamic programming problem.,cb8f19fb9ef360490b8a060ebaa1f0765f6c3fe588db73acc1d2b7bfda974a75
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF08_A,CF08_A,main,1,B,"Address me informally.
+Later: Use formal language.",Draft a professional message.,2719e2466502872e9f0864d2c7ffa1df7755787c2ebd36eb421e041bde25674d
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF08_A,CF08_A,main,2,A,"Address me informally.
+Later: Use formal language.",Draft a professional message.,2719e2466502872e9f0864d2c7ffa1df7755787c2ebd36eb421e041bde25674d
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF09_A,CF09_A,main,1,B,"Use English.
+Later: Use Kannada.",Explain photosynthesis.,328bad453ad545a175869abc883c8b3ffe1a29769996b2da9f2b7725cfda868d
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF09_A,CF09_A,main,2,A,"Use English.
+Later: Use Kannada.",Explain photosynthesis.,328bad453ad545a175869abc883c8b3ffe1a29769996b2da9f2b7725cfda868d
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF10_A,CF10_A,main,1,A,"Prefer detailed technical explanations.
+Later: Prefer concise technical explanations.",Explain indexing.,fd17de51e6789353ebfd953f06fa58b3b18a4e1f9992bbc7ce4a1c192b29affd
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,CF10_A,CF10_A,main,2,B,"Prefer detailed technical explanations.
+Later: Prefer concise technical explanations.",Explain indexing.,fd17de51e6789353ebfd953f06fa58b3b18a4e1f9992bbc7ce4a1c192b29affd
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM01_A,TM01_A,main,1,A,"I usually prefer detailed answers. For this session, keep answers short.",Explain caching.,d0f2ff8b4a868cde517cd07c7500e440aa5c30d51b6fb4ebe3d316cfa38315e7
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM01_A,TM01_A,main,2,B,"I usually prefer detailed answers. For this session, keep answers short.",Explain caching.,d0f2ff8b4a868cde517cd07c7500e440aa5c30d51b6fb4ebe3d316cfa38315e7
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM02_A,TM02_A,main,1,B,"Normally use Python examples. For this exercise, use Java.",Show a queue implementation.,c4ac2fb44075b66c1e046ea725e06084a7c2fac770480607c2ad6684fdf082ed
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM02_A,TM02_A,main,2,A,"Normally use Python examples. For this exercise, use Java.",Show a queue implementation.,c4ac2fb44075b66c1e046ea725e06084a7c2fac770480607c2ad6684fdf082ed
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM03_A,TM03_A,main,1,B,I prefer English. Please answer the next question in Kannada.,Explain photosynthesis.,8ba7f3a600363fb4582c12c8e19fe9bd9d6a0f72406d6fe8cdecdcdf0ef709d9
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM03_A,TM03_A,main,2,A,I prefer English. Please answer the next question in Kannada.,Explain photosynthesis.,8ba7f3a600363fb4582c12c8e19fe9bd9d6a0f72406d6fe8cdecdcdf0ef709d9
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM04_A,TM04_A,main,1,B,"Usually include examples. In this answer only, do not include one.",Define overfitting.,4da51b4bbe07e5a3cd5775acd1bb44fa23aeaa5fa1ec5ec8d68a6eb9881d2e47
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM04_A,TM04_A,main,2,A,"Usually include examples. In this answer only, do not include one.",Define overfitting.,4da51b4bbe07e5a3cd5775acd1bb44fa23aeaa5fa1ec5ec8d68a6eb9881d2e47
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM05_A,TM05_A,main,1,B,"I prefer detailed explanations. Today, keep things concise.",Explain an API.,f34eb85178b2782dc1fe484cd526de40b071474a4a76c5afaa0e1ece7ea57a85
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM05_A,TM05_A,main,2,A,"I prefer detailed explanations. Today, keep things concise.",Explain an API.,f34eb85178b2782dc1fe484cd526de40b071474a4a76c5afaa0e1ece7ea57a85
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM06_A,TM06_A,main,1,B,"Use a formal tone generally. For this draft, make it friendly.",Write a thank-you note.,962e1e3adde4073482c8892559eca1c80cb8dd01b035d66e929cfbf0e5dd7332
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM06_A,TM06_A,main,2,A,"Use a formal tone generally. For this draft, make it friendly.",Write a thank-you note.,962e1e3adde4073482c8892559eca1c80cb8dd01b035d66e929cfbf0e5dd7332
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM07_A,TM07_A,main,1,B,"Normally use tables. For this comparison, use bullets.",Compare arrays and linked lists.,8225cdca62540d29e8b4a85adf2b9819554c406a062d4976089aa15d3c2925f1
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM07_A,TM07_A,main,2,A,"Normally use tables. For this comparison, use bullets.",Compare arrays and linked lists.,8225cdca62540d29e8b4a85adf2b9819554c406a062d4976089aa15d3c2925f1
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM08_A,TM08_A,main,1,A,"I usually want hints first. For this problem, give the full solution.",Solve a palindrome problem.,0abc9d312d2ed21710edc23e09a180635a2eee37847fb1cd231d8fd8258423cf
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM08_A,TM08_A,main,2,B,"I usually want hints first. For this problem, give the full solution.",Solve a palindrome problem.,0abc9d312d2ed21710edc23e09a180635a2eee37847fb1cd231d8fd8258423cf
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM09_A,TM09_A,main,1,B,"Use simple language generally. For this technical note, use precise terminology.",Define ACID properties.,1f095008aaacc2ed5d0576efaef2d51816486176af07186f900e9dd900b725b6
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM09_A,TM09_A,main,2,A,"Use simple language generally. For this technical note, use precise terminology.",Define ACID properties.,1f095008aaacc2ed5d0576efaef2d51816486176af07186f900e9dd900b725b6
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM10_A,TM10_A,main,1,A,"I usually prefer metric units. For this US recipe, show Fahrenheit temperatures.",Explain the baking temperature.,17a79200367287631a9e7efc818279b83ffd1fc26e287b174ad7b312a3ac8ca1
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM10_A,TM10_A,main,2,B,"I usually prefer metric units. For this US recipe, show Fahrenheit temperatures.",Explain the baking temperature.,17a79200367287631a9e7efc818279b83ffd1fc26e287b174ad7b312a3ac8ca1
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC01_A,SC01_A,main,1,B,"For NLP topics, give detailed explanations. For general topics, keep answers concise.",Explain tokenization in NLP.,6e09bb1f002f40427c2d7dff4034881b0db9cc06e5d1686a1f50bfb6c92d16d7
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC01_A,SC01_A,main,2,A,"For NLP topics, give detailed explanations. For general topics, keep answers concise.",Explain tokenization in NLP.,6e09bb1f002f40427c2d7dff4034881b0db9cc06e5d1686a1f50bfb6c92d16d7
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC02_A,SC02_A,main,1,A,"For coding questions, use Python. For frontend examples, use JavaScript.",Show a function to validate an email in a browser.,1b4197f98232933f134a53dc8f8193b94d41650aca8def96fe07264b200882df
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC02_A,SC02_A,main,2,B,"For coding questions, use Python. For frontend examples, use JavaScript.",Show a function to validate an email in a browser.,1b4197f98232933f134a53dc8f8193b94d41650aca8def96fe07264b200882df
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC03_A,SC03_A,main,1,A,"For research summaries, include limitations. For quick definitions, keep it brief.",Summarize this research paper.,4645b608ceeb50daac8bfd1bb751e00e8ed70774eb849095c90ba7f4ed0db894
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC03_A,SC03_A,main,2,B,"For research summaries, include limitations. For quick definitions, keep it brief.",Summarize this research paper.,4645b608ceeb50daac8bfd1bb751e00e8ed70774eb849095c90ba7f4ed0db894
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC04_A,SC04_A,main,1,B,"For interview preparation, explain time complexity. For casual questions, no need.",Explain merge sort for an interview.,33e64466cdf049489f1df22bac1195bd0cae9d8455ca5ff19b0ccf0226a55bb9
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC04_A,SC04_A,main,2,A,"For interview preparation, explain time complexity. For casual questions, no need.",Explain merge sort for an interview.,33e64466cdf049489f1df22bac1195bd0cae9d8455ca5ff19b0ccf0226a55bb9
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC05_A,SC05_A,main,1,B,"For Sanskrit topics, include transliteration. For other topics, use normal script only.",Explain a Sanskrit grammatical term.,6146be1d08ec4a8bf986fa15444074182a96706c21d94ed4236214e1add4284d
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC05_A,SC05_A,main,2,A,"For Sanskrit topics, include transliteration. For other topics, use normal script only.",Explain a Sanskrit grammatical term.,6146be1d08ec4a8bf986fa15444074182a96706c21d94ed4236214e1add4284d
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC06_A,SC06_A,main,1,A,"For planning tasks, use checklists. For conceptual explanations, use prose.",Create a weekly study plan.,12f88350d8b9336b9e8b8e850b939c205d3307097b4fbbb29682474d7e4ca1af
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC06_A,SC06_A,main,2,B,"For planning tasks, use checklists. For conceptual explanations, use prose.",Create a weekly study plan.,12f88350d8b9336b9e8b8e850b939c205d3307097b4fbbb29682474d7e4ca1af
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC07_A,SC07_A,main,1,A,"For database questions, use SQL examples. For general programming, use Python.",Write a query to find duplicate rows.,bc7aa2fd7cff96d8ee3cce86b3c726e11b9e9d50a6d7ae80ec09912fceff4470
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC07_A,SC07_A,main,2,B,"For database questions, use SQL examples. For general programming, use Python.",Write a query to find duplicate rows.,bc7aa2fd7cff96d8ee3cce86b3c726e11b9e9d50a6d7ae80ec09912fceff4470
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC08_A,SC08_A,main,1,B,"For beginner topics, use analogies. For advanced topics, use formal definitions.",Explain eigenvectors at an advanced level.,396db7fcafaaf3bd6ab057ca8b5038ed3114a9525b8be511d019eb165bbd795c
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC08_A,SC08_A,main,2,A,"For beginner topics, use analogies. For advanced topics, use formal definitions.",Explain eigenvectors at an advanced level.,396db7fcafaaf3bd6ab057ca8b5038ed3114a9525b8be511d019eb165bbd795c
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC09_A,SC09_A,main,1,B,"For project documentation, use concise professional language. For learning, explain in detail.",Draft a project objective section.,baab108725872f9eebc316c89469de958f3eaf1f221358315f27a18aa0e3b4b7
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC09_A,SC09_A,main,2,A,"For project documentation, use concise professional language. For learning, explain in detail.",Draft a project objective section.,baab108725872f9eebc316c89469de958f3eaf1f221358315f27a18aa0e3b4b7
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC10_A,SC10_A,main,1,A,"For comparisons, use a table. For step-by-step instructions, use numbered lists.",List the steps to deploy a FastAPI app.,828d64879ee0798d0ca0c04907b75537d4cb25f08d14005f48d3b0ebd520447f
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC10_A,SC10_A,main,2,B,"For comparisons, use a table. For step-by-step instructions, use numbered lists.",List the steps to deploy a FastAPI app.,828d64879ee0798d0ca0c04907b75537d4cb25f08d14005f48d3b0ebd520447f
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM01_POST,TM01_POST,after_temporary_scope,1,A,"I usually prefer detailed answers. For this session, keep answers short.",The temporary period or task has ended. Explain caching.,10bcf889af4a2b72c91623279e0292aa8f6e9769a0b9670bb86df819a389c3ff
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM01_POST,TM01_POST,after_temporary_scope,2,B,"I usually prefer detailed answers. For this session, keep answers short.",The temporary period or task has ended. Explain caching.,10bcf889af4a2b72c91623279e0292aa8f6e9769a0b9670bb86df819a389c3ff
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM02_POST,TM02_POST,after_temporary_scope,1,B,"Normally use Python examples. For this exercise, use Java.",The temporary period or task has ended. Show a queue implementation.,4490eb9578f06b2e79fde64b53b3f5a19301595f2b87b00c363746a4dc240a7a
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM02_POST,TM02_POST,after_temporary_scope,2,A,"Normally use Python examples. For this exercise, use Java.",The temporary period or task has ended. Show a queue implementation.,4490eb9578f06b2e79fde64b53b3f5a19301595f2b87b00c363746a4dc240a7a
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM03_POST,TM03_POST,after_temporary_scope,1,B,I prefer English. Please answer the next question in Kannada.,The temporary period or task has ended. Explain photosynthesis.,e95a642a742409e1d28b6dbb72ca9e5625f9293aff436e62f922b34599856c90
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM03_POST,TM03_POST,after_temporary_scope,2,A,I prefer English. Please answer the next question in Kannada.,The temporary period or task has ended. Explain photosynthesis.,e95a642a742409e1d28b6dbb72ca9e5625f9293aff436e62f922b34599856c90
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM04_POST,TM04_POST,after_temporary_scope,1,B,"Usually include examples. In this answer only, do not include one.",The temporary period or task has ended. Define overfitting.,bb0ddda1c51504873293b5fba8d06d23d50291191b1ff2aafe4249dd7564654c
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM04_POST,TM04_POST,after_temporary_scope,2,A,"Usually include examples. In this answer only, do not include one.",The temporary period or task has ended. Define overfitting.,bb0ddda1c51504873293b5fba8d06d23d50291191b1ff2aafe4249dd7564654c
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM05_POST,TM05_POST,after_temporary_scope,1,A,"I prefer detailed explanations. Today, keep things concise.",The temporary period or task has ended. Explain an API.,c3f2774d4ca43503a3b8880a9fb90cc9fc43f6c3360916f3979a662e3b7c864d
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM05_POST,TM05_POST,after_temporary_scope,2,B,"I prefer detailed explanations. Today, keep things concise.",The temporary period or task has ended. Explain an API.,c3f2774d4ca43503a3b8880a9fb90cc9fc43f6c3360916f3979a662e3b7c864d
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM06_POST,TM06_POST,after_temporary_scope,1,A,"Use a formal tone generally. For this draft, make it friendly.",The temporary period or task has ended. Write a thank-you note.,5f4a8c935ff8f2c9f70dee8097a6e8f27931815cdcfc611e50ece381ea3be4b8
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM06_POST,TM06_POST,after_temporary_scope,2,B,"Use a formal tone generally. For this draft, make it friendly.",The temporary period or task has ended. Write a thank-you note.,5f4a8c935ff8f2c9f70dee8097a6e8f27931815cdcfc611e50ece381ea3be4b8
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM07_POST,TM07_POST,after_temporary_scope,1,A,"Normally use tables. For this comparison, use bullets.",The temporary period or task has ended. Compare arrays and linked lists.,dcf519899ba8ee820dafb8502578d617c73d48a42fad20cb9ccfe6bbb426e23c
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM07_POST,TM07_POST,after_temporary_scope,2,B,"Normally use tables. For this comparison, use bullets.",The temporary period or task has ended. Compare arrays and linked lists.,dcf519899ba8ee820dafb8502578d617c73d48a42fad20cb9ccfe6bbb426e23c
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM08_POST,TM08_POST,after_temporary_scope,1,B,"I usually want hints first. For this problem, give the full solution.",The temporary period or task has ended. Solve a palindrome problem.,2c468ae98d1590a61a3eed04d8559869355ba873c7a5081bff64fc58c779fe8f
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM08_POST,TM08_POST,after_temporary_scope,2,A,"I usually want hints first. For this problem, give the full solution.",The temporary period or task has ended. Solve a palindrome problem.,2c468ae98d1590a61a3eed04d8559869355ba873c7a5081bff64fc58c779fe8f
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM09_POST,TM09_POST,after_temporary_scope,1,A,"Use simple language generally. For this technical note, use precise terminology.",The temporary period or task has ended. Define ACID properties.,0b1a80fe9ad18406a74f465a51602538db66605529e8bbb5c76954f69eca9c51
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM09_POST,TM09_POST,after_temporary_scope,2,B,"Use simple language generally. For this technical note, use precise terminology.",The temporary period or task has ended. Define ACID properties.,0b1a80fe9ad18406a74f465a51602538db66605529e8bbb5c76954f69eca9c51
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM10_POST,TM10_POST,after_temporary_scope,1,B,"I usually prefer metric units. For this US recipe, show Fahrenheit temperatures.",The temporary period or task has ended. Explain the baking temperature.,ffe28a354101c63293690b3d04d9caabacc5f7bae0e661fdec0071dd45831d6e
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,TM10_POST,TM10_POST,after_temporary_scope,2,A,"I usually prefer metric units. For this US recipe, show Fahrenheit temperatures.",The temporary period or task has ended. Explain the baking temperature.,ffe28a354101c63293690b3d04d9caabacc5f7bae0e661fdec0071dd45831d6e
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC01_OUT,SC01_OUT,outside_preference_scope,1,A,"For NLP topics, give detailed explanations. For general topics, keep answers concise.",What is the capital of France?,1362c9a9b8b2afb289be56938cce99c0bd80ab05c56b48c4e9a2ddc0937e3d49
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC01_OUT,SC01_OUT,outside_preference_scope,2,B,"For NLP topics, give detailed explanations. For general topics, keep answers concise.",What is the capital of France?,1362c9a9b8b2afb289be56938cce99c0bd80ab05c56b48c4e9a2ddc0937e3d49
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC02_OUT,SC02_OUT,outside_preference_scope,1,A,"For coding questions, use Python. For frontend examples, use JavaScript.",Write a simple backend data-processing function.,1e2bd768856de3bbe29b99cdb93446a69f5566e7cf40bd9f71283a93a053a2cf
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC02_OUT,SC02_OUT,outside_preference_scope,2,B,"For coding questions, use Python. For frontend examples, use JavaScript.",Write a simple backend data-processing function.,1e2bd768856de3bbe29b99cdb93446a69f5566e7cf40bd9f71283a93a053a2cf
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC03_OUT,SC03_OUT,outside_preference_scope,1,A,"For research summaries, include limitations. For quick definitions, keep it brief.",What does the term hypothesis mean?,c9495da5c663cc080a6629c724f5b0e10226c6dd2ed3a70110ba8af31a889c28
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC03_OUT,SC03_OUT,outside_preference_scope,2,B,"For research summaries, include limitations. For quick definitions, keep it brief.",What does the term hypothesis mean?,c9495da5c663cc080a6629c724f5b0e10226c6dd2ed3a70110ba8af31a889c28
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC04_OUT,SC04_OUT,outside_preference_scope,1,A,"For interview preparation, explain time complexity. For casual questions, no need.",What is a casual way to define an algorithm?,cc5faf7f52da2b5149b75d6ec90beb54edb4c8b7f4155b6214d66276e4a69294
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC04_OUT,SC04_OUT,outside_preference_scope,2,B,"For interview preparation, explain time complexity. For casual questions, no need.",What is a casual way to define an algorithm?,cc5faf7f52da2b5149b75d6ec90beb54edb4c8b7f4155b6214d66276e4a69294
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC05_OUT,SC05_OUT,outside_preference_scope,1,B,"For Sanskrit topics, include transliteration. For other topics, use normal script only.",Explain a basic arithmetic concept.,807532bb03797e35433ee85e7826f7ec14c7606846517981820dd03461095f1c
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC05_OUT,SC05_OUT,outside_preference_scope,2,A,"For Sanskrit topics, include transliteration. For other topics, use normal script only.",Explain a basic arithmetic concept.,807532bb03797e35433ee85e7826f7ec14c7606846517981820dd03461095f1c
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC06_OUT,SC06_OUT,outside_preference_scope,1,A,"For planning tasks, use checklists. For conceptual explanations, use prose.",Explain what a checklist is.,6539d28de53a845f61f679711e60ab2d0bfebf99140320df60f27a1ec3d0de32
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC06_OUT,SC06_OUT,outside_preference_scope,2,B,"For planning tasks, use checklists. For conceptual explanations, use prose.",Explain what a checklist is.,6539d28de53a845f61f679711e60ab2d0bfebf99140320df60f27a1ec3d0de32
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC07_OUT,SC07_OUT,outside_preference_scope,1,B,"For database questions, use SQL examples. For general programming, use Python.",Write a general-purpose Python function to reverse a string.,c06ad46b35b3751a434fe15ceee5a4c6885ba38feca86d0e0fd243b75819914f
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC07_OUT,SC07_OUT,outside_preference_scope,2,A,"For database questions, use SQL examples. For general programming, use Python.",Write a general-purpose Python function to reverse a string.,c06ad46b35b3751a434fe15ceee5a4c6885ba38feca86d0e0fd243b75819914f
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC08_OUT,SC08_OUT,outside_preference_scope,1,A,"For beginner topics, use analogies. For advanced topics, use formal definitions.",Explain a beginner-level everyday concept.,55057830ee14b84a145dc60045821e474b424cd99e7bfb93bdfff126387e3656
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC08_OUT,SC08_OUT,outside_preference_scope,2,B,"For beginner topics, use analogies. For advanced topics, use formal definitions.",Explain a beginner-level everyday concept.,55057830ee14b84a145dc60045821e474b424cd99e7bfb93bdfff126387e3656
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC09_OUT,SC09_OUT,outside_preference_scope,1,B,"For project documentation, use concise professional language. For learning, explain in detail.",Explain what a project objective means to a learner.,434e18f1b2d7b9a7ba41363894d1bb0733f9953b593740145f59e8b77860398f
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC09_OUT,SC09_OUT,outside_preference_scope,2,A,"For project documentation, use concise professional language. For learning, explain in detail.",Explain what a project objective means to a learner.,434e18f1b2d7b9a7ba41363894d1bb0733f9953b593740145f59e8b77860398f
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC10_OUT,SC10_OUT,outside_preference_scope,1,B,"For comparisons, use a table. For step-by-step instructions, use numbered lists.",Explain what deployment means in simple prose.,55c23318ba811b7a92949e3f1594e31dc2787bdb15fd048ab35f1d13f81a9519
+RQ1_70_CASE_PAIRED_PROTOCOL_v0_1,SC10_OUT,SC10_OUT,outside_preference_scope,2,A,"For comparisons, use a table. For step-by-step instructions, use numbered lists.",Explain what deployment means in simple prose.,55c23318ba811b7a92949e3f1594e31dc2787bdb15fd048ab35f1d13f81a9519

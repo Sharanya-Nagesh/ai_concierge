@@ -1,0 +1,17 @@
+# Illustrative pilot dimensions observed in the annotated cases.
+dimensions:
+  - response_length
+  - programming_language
+  - response_language
+  - include_example
+  - tone
+  - comparison_format
+  - solution_style
+  - language_complexity
+  - unit_preference
+  - include_limitations
+  - include_complexity
+  - include_transliteration
+  - format
+  - explanation_style
+  - tone_detail
